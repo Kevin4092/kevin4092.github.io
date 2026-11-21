@@ -2,59 +2,53 @@
 <html lang="de">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Apps · kstaut.de</title>
-  <meta name="description" content="Hier entstehen meine Apps – bald mit Support, Datenschutzerklärung und Impressum.">
-  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Einfache Apps für iPhone und iPad. Einmal kaufen, fertig: keine Werbung, kein Abo, kein Konto.">
+  <link rel="canonical" href="https://apps.kstaut.de/">
+  <link rel="alternate" hreflang="de" href="https://apps.kstaut.de/">
+  <link rel="alternate" hreflang="en" href="https://apps.kstaut.de/en/">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <main class="hero">
-    <span class="badge"><span class="dot" aria-hidden="true"></span>Coming soon</span>
+<header class="breite kopf">
+  <a class="marke" href="./">apps.kstaut.de</a>
+  <nav><a href="en/" lang="en" hreflang="en">English</a></nav>
+</header>
 
-    <h1>Hier entstehen<br> <span class="gradient">meine Apps.</span></h1>
-    <p class="lead">
-      Diese Seite wird bald das Zuhause meiner Apps – mit allen Infos, Support
-      sowie Datenschutzerklärung und Impressum. Schau gern bald wieder vorbei.
-    </p>
+<main class="breite">
+  <section class="auftakt">
+    <h1>Einfache Apps.<br>Ohne Werbung.</h1>
+    <p>Jede App macht eine Sache, und die ordentlich. Du kaufst sie einmal und hast alles: kein Abo, keine In-App-Käufe, kein Konto, kein Tracking.</p>
+  </section>
 
-    <ul class="cards">
-      <li class="card">
-        <span class="icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg>
-        </span>
-        <h2>Apps</h2>
-        <p>Alle Apps auf einen Blick, mit Beschreibung und Download-Links.</p>
-        <span class="status">In Arbeit</span>
-      </li>
-      <li class="card">
-        <span class="icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
-        </span>
-        <h2>Support</h2>
-        <p>Hilfe, Antworten auf häufige Fragen und Kontakt.</p>
-        <span class="status">Bald verfügbar</span>
-      </li>
-      <li class="card">
-        <span class="icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-        </span>
-        <h2>Datenschutz</h2>
-        <p>Welche Daten meine Apps verarbeiten – transparent erklärt.</p>
-        <span class="status">In Vorbereitung</span>
-      </li>
-      <li class="card">
-        <span class="icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>
-        </span>
-        <h2>Impressum</h2>
-        <p>Anbieterkennzeichnung und Kontaktdaten.</p>
-        <span class="status">In Vorbereitung</span>
-      </li>
-    </ul>
-  </main>
+  <!-- Eine App = ein <article class="app">. Für die nächste App diesen Block kopieren und anpassen. -->
+  <article class="app" id="kalender-als-pdf">
+    <div class="worte">
+      <img class="symbol" src="bilder/kalender-als-pdf/symbol.png" width="360" height="360" alt="">
+      <h2>Kalender als PDF</h2>
+      <p class="satz">Dein Kalender auf Papier. Aus deinen Terminen wird in Sekunden ein fertiger Plan zum Drucken, Teilen oder Aufhängen – für einen Tag, eine Woche, einen Monat oder das ganze Jahr.</p>
+      <p>Fünf Vorlagen stehen zur Wahl: Liste, Zeitraster, Familie, Tagesplan und Monat. Deine Termine bleiben dabei auf deinem Gerät.</p>
+      <!-- VOR der Veröffentlichung gilt die erste Zeile. NACH der Veröffentlichung: erste Zeile löschen,
+           zweite Zeile einkommentieren (die Adresse stimmt schon). -->
+      <p class="fakten">Für iPhone und iPad · erscheint in Kürze im App Store</p>
+      <!-- <p class="fakten">Für iPhone und iPad · <a href="https://apps.apple.com/de/app/id6829254541">im App Store ansehen</a></p> -->
+      <p class="wege">
+          <a href="kalender-als-pdf/support/">Hilfe</a>
+          <a href="kalender-als-pdf/datenschutz/">Datenschutz</a>
+      </p>
+    </div>
+    <img class="bild" src="bilder/kalender-als-pdf/titel-de.webp" width="1852" height="1859" alt="Ein ausgedruckter Wochenplan hängt an einem roten Magneten, dahinter ein Monatsblatt, davor ein iPhone mit der App.">
+  </article>
 
-  <footer>© 2026 apps.kstaut.de</footer>
+  <p class="mehr">Weitere Apps sind in Arbeit.</p>
+</main>
+
+<footer class="breite fuss">
+  <span>© 2026 apps.kstaut.de</span>
+  <a href="impressum.html">Impressum</a>
+  <a href="datenschutz.html">Datenschutz</a>
+</footer>
 </body>
 </html>

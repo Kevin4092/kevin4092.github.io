@@ -1,193 +1,173 @@
+/* apps.kstaut.de
+   Papier und Tinte, Systemschrift. Keine fremden Schriften, keine Skripte, keine Cookies –
+   nichts wird von anderen Servern nachgeladen. */
+
 :root {
-  --bg: #f6f7fb;
-  --fg: #14161c;
-  --muted: #5d6475;
-  --card: rgba(255, 255, 255, 0.72);
-  --border: rgba(20, 22, 28, 0.08);
-  --accent: #5b5bf6;
-  --accent-2: #13a7bd;
+  --papier: #f6f0e4;
+  --tinte: #17211f;
+  --grau: #56605d;
+  --linie: rgba(23, 33, 31, 0.16);
+  --link: #0a655f;
+  --rot: #e23b57;
+  --gelb: #f5b52a;
+  --marker: #ffe07a;
+  color-scheme: light dark;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #0d0f14;
-    --fg: #eef0f5;
-    --muted: #9aa2b4;
-    --card: rgba(255, 255, 255, 0.04);
-    --border: rgba(255, 255, 255, 0.09);
-    --accent: #8b8bff;
-    --accent-2: #4fd1e0;
+    --papier: #141c1a;
+    --tinte: #f1ebe0;
+    --grau: #a7b1ad;
+    --linie: rgba(241, 235, 224, 0.2);
+    --link: #78d8cd;
+    --marker: rgba(255, 214, 90, 0.32);
   }
 }
 
 * { box-sizing: border-box; }
 
+html { -webkit-text-size-adjust: 100%; }
+
 body {
   margin: 0;
-  min-height: 100vh;
-  min-height: 100dvh;
-  display: flex;
-  flex-direction: column;
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  line-height: 1.6;
-  color: var(--fg);
-  background: var(--bg);
+  background: var(--papier);
+  color: var(--tinte);
+  font: 1.0625rem/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, Roboto, "Helvetica Neue", Arial, sans-serif;
   -webkit-font-smoothing: antialiased;
-  overflow-x: hidden;
-  isolation: isolate;
+  overflow-wrap: break-word;
 }
 
-/* Weiche Farbflächen im Hintergrund */
-body::before,
-body::after {
-  content: "";
-  position: fixed;
-  z-index: -1;
-  width: 42rem;
-  height: 42rem;
-  border-radius: 50%;
-  filter: blur(60px);
-  opacity: 0.22;
-  pointer-events: none;
-}
-body::before {
-  top: -18rem;
-  right: -14rem;
-  background: radial-gradient(circle, var(--accent), transparent 65%);
-}
-body::after {
-  bottom: -20rem;
-  left: -16rem;
-  background: radial-gradient(circle, var(--accent-2), transparent 65%);
-}
+img { display: block; max-width: 100%; height: auto; }
 
-.hero {
-  flex: 1;
-  width: 100%;
-  max-width: 760px;
-  margin: 0 auto;
-  padding: clamp(4rem, 16vh, 9rem) 1.25rem 3rem;
-}
+a { color: var(--link); text-decoration-thickness: 0.08em; text-underline-offset: 0.2em; }
+a:hover { text-decoration-thickness: 0.14em; }
+a:focus-visible { outline: 3px solid var(--gelb); outline-offset: 3px; border-radius: 2px; }
 
-.badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.55rem;
-  padding: 0.35rem 0.85rem;
-  font-size: 0.85rem;
-  font-weight: 600;
-  color: var(--muted);
-  background: var(--card);
-  border: 1px solid var(--border);
-  border-radius: 999px;
-  backdrop-filter: blur(8px);
-}
+h1, h2, h3 { margin: 0; line-height: 1.08; letter-spacing: -0.025em; text-wrap: balance; }
 
-.dot {
-  width: 0.5rem;
-  height: 0.5rem;
-  border-radius: 50%;
-  background: var(--accent);
-  animation: pulse 2s ease-out infinite;
-}
+.breite { max-width: 66rem; margin: 0 auto; padding-left: 1.5rem; padding-right: 1.5rem; }
 
-@keyframes pulse {
-  0%   { box-shadow: 0 0 0 0 color-mix(in srgb, var(--accent) 55%, transparent); }
-  70%  { box-shadow: 0 0 0 0.5rem transparent; }
-  100% { box-shadow: 0 0 0 0 transparent; }
-}
+/* ---------------------------------------------------------------- Kopf und Fuß */
 
-h1 {
-  margin: 1.25rem 0 1rem;
-  font-size: clamp(2.4rem, 7vw, 4rem);
-  line-height: 1.05;
-  letter-spacing: -0.03em;
-}
-
-.gradient {
-  background: linear-gradient(90deg, var(--accent), var(--accent-2));
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-}
-
-.lead {
-  max-width: 36rem;
-  margin: 0 0 3rem;
-  font-size: 1.15rem;
-  color: var(--muted);
-}
-
-.cards {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 1rem;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.card {
+.kopf {
   display: flex;
-  flex-direction: column;
-  padding: 1.25rem;
-  background: var(--card);
-  border: 1px solid var(--border);
-  border-radius: 1rem;
-  backdrop-filter: blur(12px);
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-top: 1.5rem;
+  padding-bottom: 1.5rem;
 }
 
-.icon {
-  display: grid;
-  place-items: center;
-  width: 2.5rem;
-  height: 2.5rem;
-  color: var(--accent);
-  background: color-mix(in srgb, var(--accent) 12%, transparent);
-  border-radius: 0.75rem;
+.marke { color: inherit; font-weight: 750; letter-spacing: -0.01em; text-decoration: none; }
+.marke::before {
+  content: "";
+  display: inline-block;
+  width: 0.72em;
+  height: 0.72em;
+  margin-right: 0.5em;
+  border-radius: 50%;
+  background: var(--rot);
 }
+.marke:hover { text-decoration: underline; }
 
-.icon svg {
-  width: 1.25rem;
-  height: 1.25rem;
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 2;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
+.kopf nav a { color: inherit; font-weight: 600; }
 
-.card h2 {
-  margin: 0.9rem 0 0.25rem;
-  font-size: 1.05rem;
-}
-
-.card p {
-  flex: 1;
-  margin: 0 0 1rem;
+.fuss {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.6rem;
+  padding-top: 2.5rem;
+  padding-bottom: 3.5rem;
+  color: var(--grau);
   font-size: 0.95rem;
-  color: var(--muted);
+}
+.fuss a { color: inherit; }
+.fuss a[aria-current] { color: var(--tinte); font-weight: 600; }
+
+/* ---------------------------------------------------------------- Apps-Seite */
+
+.auftakt { padding: clamp(2.5rem, 8vw, 5.5rem) 0 clamp(1.5rem, 5vw, 3rem); }
+
+.auftakt h1 {
+  font-size: clamp(2.8rem, 9vw, 5.4rem);
+  font-weight: 800;
+  line-height: 0.97;
+  letter-spacing: -0.04em;
 }
 
-.status {
-  font-size: 0.72rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--accent);
+.auftakt p { max-width: 35rem; margin: 1.7rem 0 0; font-size: 1.25rem; line-height: 1.5; }
+
+/* Ein Eintrag je App: links die Worte, rechts ein Bild. */
+.app {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+  gap: clamp(1.5rem, 4vw, 3.5rem);
+  align-items: center;
+  padding: clamp(2rem, 5vw, 3.5rem) 0;
+  border-top: 1px solid var(--linie);
 }
 
-footer {
-  padding: 2rem 1rem;
-  font-size: 0.85rem;
-  text-align: center;
-  color: var(--muted);
+.symbol { width: 5.5rem; border-radius: 22.5%; box-shadow: 0 0.5rem 1.3rem rgba(30, 24, 8, 0.28); }
+
+.app h2 { margin-top: 1.4rem; font-size: clamp(2rem, 4.6vw, 2.9rem); font-weight: 800; letter-spacing: -0.035em; }
+
+.app p { margin: 0.9rem 0 0; }
+.app .satz { font-size: 1.2rem; line-height: 1.5; }
+.app .fakten { margin-top: 1.4rem; color: var(--grau); }
+.app .wege { display: flex; flex-wrap: wrap; gap: 0.3rem 1.6rem; font-weight: 650; }
+
+/* Das Bild hat rundum durchsichtigen Rand für die Schatten; negative Ränder holen das Motiv wieder heran. */
+.app .bild { width: 118%; max-width: none; margin: -7% -9% -11% -9%; }
+
+.mehr { margin: 0; padding-top: 2rem; border-top: 1px solid var(--linie); color: var(--grau); }
+
+/* ---------------------------------------------------------------- Textseiten (Hilfe, Datenschutz, Impressum) */
+
+.text { padding-top: clamp(1.5rem, 5vw, 3.5rem); padding-bottom: 2rem; }
+.text > * { max-width: 44rem; }
+
+.text .zurueck { font-weight: 600; }
+
+.text h1 {
+  margin-top: 1.4rem;
+  font-size: clamp(2.3rem, 6.5vw, 3.6rem);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.04em;
 }
 
-@media (max-width: 560px) {
-  .cards { grid-template-columns: 1fr; }
+.text h2 { margin-top: 2.8rem; font-size: 1.5rem; font-weight: 800; letter-spacing: -0.025em; }
+.text h3 { margin-top: 1.9rem; font-size: 1.12rem; letter-spacing: -0.01em; }
+
+.text p, .text ul, .text ol, .text address { margin: 0.7rem 0 0; }
+.text ul, .text ol { padding-left: 1.3rem; }
+.text li + li { margin-top: 0.35rem; }
+.text address { font-style: normal; }
+
+.vorspann { margin-top: 1.2rem !important; font-size: 1.2rem; line-height: 1.5; }
+
+/* Fragen und Antworten */
+.fragen h2 { margin-top: 2.2rem; font-size: 1.25rem; line-height: 1.25; letter-spacing: -0.015em; }
+
+.stand { margin-top: 3rem !important; color: var(--grau); font-size: 0.95rem; }
+
+/* Platzhalter, die noch von Hand ausgefüllt werden. Wenn alles eingetragen ist: diese Regel löschen. */
+.todo { padding: 0.05em 0.25em; border-radius: 0.2em; background: var(--marker); color: inherit; }
+
+/* ---------------------------------------------------------------- schmale Bildschirme */
+
+@media (max-width: 50rem) {
+  .app { grid-template-columns: minmax(0, 1fr); }
+  .app .bild { width: 112%; max-width: 34rem; margin: -4% -6% -9% -8%; }
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .dot { animation: none; }
+@media (max-width: 44rem) {
+  .breite { padding-left: 1.25rem; padding-right: 1.25rem; }
+  .symbol { width: 4.75rem; }
+}
+
+@media print {
+  .kopf nav, .fuss { display: none; }
+  body { background: #fff; color: #000; }
 }
