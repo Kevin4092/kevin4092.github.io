@@ -9,46 +9,59 @@
   <link rel="alternate" hreflang="de" href="https://apps.kstaut.de/">
   <link rel="alternate" hreflang="en" href="https://apps.kstaut.de/en/">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../css/fonts.css">
+  <link rel="stylesheet" href="../css/tokens.css">
+  <link rel="stylesheet" href="../css/kreide.css">
+  <link rel="stylesheet" href="../css/seite.css">
 </head>
 <body>
-<header class="breite kopf">
-  <a class="marke" href="../en/">apps.kstaut.de</a>
-  <nav><a href="../" lang="de" hreflang="de">Deutsch</a></nav>
+<div class="web">
+<header class="top">
+  <a class="name" href="../en/">apps.kstaut.de</a>
+  <nav class="words" aria-label="Language"><a href="../" lang="de" hreflang="de">Deutsch</a></nav>
 </header>
 
-<main class="breite">
-  <section class="auftakt">
-    <h1>Simple apps.<br>No ads.</h1>
+<main>
+  <section class="hero">
+    <h1>Simple apps. No ads.</h1>
     <p>Each app does one thing, and does it properly. You buy it once and get everything: no subscription, no in-app purchases, no account, no tracking.</p>
   </section>
 
   <!-- One app = one <article class="app">. Copy this block for the next app. -->
   <article class="app" id="calendar-to-pdf">
-    <div class="worte">
-      <img class="symbol" src="../bilder/kalender-als-pdf/symbol.png" width="360" height="360" alt="">
+    <div>
       <h2>Calendar to PDF</h2>
-      <p class="satz">Your calendar, on paper. In seconds your events become a ready-made plan to print, share or pin up – for a day, a week, a month or the whole year.</p>
+      <p>Your calendar, on paper. In seconds your events become a ready-made plan to print, share or pin up – for a day, a week, a month or the whole year.</p>
       <p>There are five layouts to choose from: List, Time Grid, Family, Day Plan and Month. Your events stay on your device.</p>
-      <!-- BEFORE release the first line applies. AFTER release: delete the first line and uncomment the second
+      <p class="facts">For iPhone and iPad</p>
+      <div class="acts">
+        <!-- BEFORE release the first line applies. AFTER release: delete the first line and uncomment the second
            (the address is already correct). -->
-      <p class="fakten">For iPhone and iPad · coming soon to the App Store</p>
-      <!-- <p class="fakten">For iPhone and iPad · <a href="https://apps.apple.com/app/id6829254541">view on the App Store</a></p> -->
-      <p class="wege">
-          <a href="../calendar-to-pdf/support/">Help</a>
-          <a href="../calendar-to-pdf/privacy/">Privacy</a>
-      </p>
+        <span class="tag tag-line">Coming soon to the App Store</span>
+        <!-- <a class="b b-solid b-l" href="https://apps.apple.com/app/id6829254541">View on the App Store</a> -->
+        <span class="pair">
+          <a class="b b-soft b-l" href="../calendar-to-pdf/support/">Help</a>
+          <a class="b b-soft b-l" href="../calendar-to-pdf/privacy/">Privacy</a>
+        </span>
+      </div>
     </div>
-    <img class="bild" src="../bilder/kalender-als-pdf/titel-en.webp" width="1851" height="1859" alt="A printed weekly plan held by a red magnet, a month sheet behind it and an iPhone showing the app in front.">
+    <div class="shot">
+      <img src="../bilder/kalender-als-pdf/blatt-en.webp" width="1200" height="1553" alt="A weekly plan as a finished page: one row per day with its events, tasks below.">
+      <picture>
+        <source srcset="../bilder/kalender-als-pdf/app-en-dunkel.webp" media="(prefers-color-scheme: dark)">
+        <img class="screen" src="../bilder/kalender-als-pdf/app-en-hell.webp" width="660" height="1434" alt="The app on iPhone: the page preview at the top, period and layout below, then Print, Save and Share.">
+      </picture>
+    </div>
   </article>
 
-  <p class="mehr">More apps are on the way.</p>
+  <p class="more">More apps are on the way.</p>
 </main>
 
-<footer class="breite fuss">
+<footer class="end">
   <span>© 2026 apps.kstaut.de</span>
   <a href="../impressum.html">Legal notice (German)</a>
   <a href="../en/privacy.html">Privacy</a>
 </footer>
+</div>
 </body>
 </html>

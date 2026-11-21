@@ -7,20 +7,24 @@
   <meta name="description" content="Impressum und Anbieterkennzeichnung für apps.kstaut.de und meine Apps im App Store.">
   <link rel="canonical" href="https://apps.kstaut.de/impressum.html">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/kreide.css">
+  <link rel="stylesheet" href="css/seite.css">
 </head>
 <body>
-<header class="breite kopf">
-  <a class="marke" href="./">apps.kstaut.de</a>
-  <nav><a href="en/" lang="en" hreflang="en">English</a></nav>
+<div class="web">
+<header class="top">
+  <a class="name" href="./">apps.kstaut.de</a>
+  <nav class="words" aria-label="Sprache"><a href="en/" lang="en" hreflang="en">English</a></nav>
 </header>
 
-<main class="breite text">
-  <a class="zurueck" href="./">← Startseite</a>
-  <h1>Impressum</h1>
-  <p class="vorspann">Angaben gemäß § 5 DDG. Dieses Impressum gilt für diese Website und für meine Apps im App Store.</p>
+<main class="text">
+  <a class="word" href="./">← Startseite</a>
+  <h1 class="display">Impressum</h1>
+  <p class="lead">Angaben gemäß § 5 DDG. Dieses Impressum gilt für diese Website und für meine Apps im App Store.</p>
 
-  <h2>Anbieter</h2>
+  <h2 class="h2">Anbieter</h2>
   <address>
     <span class="todo">[Vorname Nachname]</span><br>
     <span class="todo">[Straße Hausnummer]</span><br>
@@ -28,7 +32,7 @@
     Deutschland
   </address>
 
-  <h2>Kontakt</h2>
+  <h2 class="h2">Kontakt</h2>
   <!-- Neben der E-Mail-Adresse verlangt § 5 DDG einen zweiten schnellen Kontaktweg. Üblich ist die Telefonnummer. -->
   <p>
     E-Mail: <a class="todo" href="mailto:[E-Mail-Adresse]">[E-Mail-Adresse]</a><br>
@@ -37,23 +41,24 @@
 
   <!-- Nur angeben, wenn du eine Umsatzsteuer-ID (§ 27a UStG) oder eine Wirtschafts-ID (§ 139c AO) hast.
        Hast du keine von beiden: den ganzen Abschnitt „Umsatzsteuer“ löschen. Die Steuernummer gehört NICHT hierher. -->
-  <h2>Umsatzsteuer</h2>
+  <h2 class="h2">Umsatzsteuer</h2>
   <p>Umsatzsteuer-Identifikationsnummer gemäß § 27a UStG: <span class="todo">[USt-IdNr. oder W-IdNr.]</span></p>
 
-  <h2>Kauf über den App Store</h2>
+  <h2 class="h2">Kauf über den App Store</h2>
   <p>Meine Apps werden über den App Store von Apple verkauft. Kauf, Bezahlung und Erstattung laufen über Apple. Bei Fragen zu einer App helfe ich gern direkt; den Kontakt findest du oben und auf der Hilfe-Seite der jeweiligen App.</p>
 
-  <h2>Verbraucherstreitbeilegung</h2>
+  <h2 class="h2">Verbraucherstreitbeilegung</h2>
   <p>Ich bin nicht bereit und nicht verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.</p>
 
-  <h2>Datenschutz</h2>
+  <h2 class="h2">Datenschutz</h2>
   <p>Wie ich mit Daten umgehe, steht in der <a href="datenschutz.html">Datenschutzerklärung</a>. Jede App hat zusätzlich eine eigene.</p>
 </main>
 
-<footer class="breite fuss">
+<footer class="end">
   <span>© 2026 apps.kstaut.de</span>
   <a href="impressum.html" aria-current="page">Impressum</a>
   <a href="datenschutz.html">Datenschutz</a>
 </footer>
+</div>
 </body>
 </html>
