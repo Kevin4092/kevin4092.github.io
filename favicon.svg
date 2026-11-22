@@ -1,12 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 28 28">
   <style>
-    .a { fill: #151513; } .b { fill: #FBFAF8; }
-    @media (prefers-color-scheme: dark) { .a { fill: #EDECE8; } .b { fill: #0C0C0B; } }
+    .f { fill: #151513; } .s { fill: none; stroke: #151513; }
+    @media (prefers-color-scheme: dark) { .f { fill: #EDECE8; } .s { stroke: #EDECE8; } }
   </style>
-  <rect class="a" width="64" height="64" rx="12"/>
-  <rect class="b" x="18" y="12" width="28" height="40" rx="3"/>
-  <rect class="a" x="23" y="19" width="12" height="4" rx="1"/>
-  <rect class="a" x="23" y="29" width="18" height="2"/>
-  <rect class="a" x="23" y="36" width="18" height="2"/>
-  <rect class="a" x="23" y="43" width="11" height="2"/>
+  <rect class="f" x="1" y="1" width="11.5" height="11.5" rx="3"/>
+  <rect class="f" x="15.5" y="1" width="11.5" height="11.5" rx="3"/>
+  <rect class="f" x="1" y="15.5" width="11.5" height="11.5" rx="3"/>
+  <rect class="s" x="16.25" y="16.25" width="10" height="10" rx="2.25" stroke-width="1.5"/>
 </svg>

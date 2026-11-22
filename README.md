@@ -28,10 +28,12 @@ Alle Stellen sind rot umrandet. Die Platzhalter heißen überall gleich, also am
 
 | Platzhalter | steht in |
 |---|---|
-| `[Vorname Nachname]`, `[Straße Hausnummer]`, `[PLZ Ort]` | Impressum und alle Datenschutzseiten |
+| `[Vorname Nachname]` | Impressum, alle Datenschutzseiten und die Fußzeile jeder Seite (© 2026 …) |
+| `[Straße Hausnummer]`, `[PLZ Ort]` | Impressum und alle Datenschutzseiten |
 | `[E-Mail-Adresse]` | zusätzlich auf den Hilfe-Seiten (steht je Stelle zweimal: im Text und im `mailto:`-Link) |
 | `[Telefonnummer]` | Impressum |
-| `[USt-IdNr. oder W-IdNr.]` | Impressum – den Abschnitt löschen, wenn es keine der beiden Nummern gibt |
+| `[USt-IdNr.]`, `[W-IdNr.]` | Impressum – nur eine der beiden Zeilen behalten; den ganzen Abschnitt löschen, wenn es keine der beiden Nummern gibt |
+| `[E-Mail-Anbieter, Sitz]` | `datenschutz.html` und `en/privacy.html`, z. B. „GMX, United Internet AG, Montabaur“ |
 | `[Datenschutzbehörde deines Bundeslands]` | `datenschutz.html` und `en/privacy.html` |
 
 Prüfen, ob noch etwas offen ist (darf nichts mehr ausgeben):
@@ -42,7 +44,7 @@ grep -rn "\[[A-ZÄÖÜ][^]]*\]" --include="*.html" .
 
 Zum Schluss in `css/seite.css` die Regel `.todo` löschen, dann verschwindet die rote Umrandung.
 
-Name, Anschrift, Telefon und E-Mail sollten zu den Angaben passen, die bei Apple für den Händlerstatus (Digital Services Act) hinterlegt sind – Apple zeigt sie im App Store ebenfalls an. Die Rechtstexte sind sorgfältig vorbereitet, ersetzen aber keine Rechtsberatung.
+Die Anschrift muss ladungsfähig sein (kein Postfach). Name, Anschrift, Telefon und E-Mail sollten zu den Angaben passen, die bei Apple für den Händlerstatus (Digital Services Act) hinterlegt sind – Apple zeigt sie im App Store ebenfalls an. Die Rechtstexte sind sorgfältig vorbereitet, ersetzen aber keine Rechtsberatung.
 
 ## Veröffentlichen
 
