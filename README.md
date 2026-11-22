@@ -13,7 +13,7 @@ Gestaltet nach meinem Designschema „Kreide“ (`design-system`, dort `DESIGN.m
 | `index.html`, `en/index.html` | Apps-Seite (Deutsch, Englisch). Eine App = ein `<article class="app">`. |
 | `impressum.html` | Impressum für die Website und alle Apps |
 | `datenschutz.html`, `en/privacy.html` | Datenschutzerklärung der Website; verweist auf die Erklärung jeder App |
-| `kalender-als-pdf/support/`, `kalender-als-pdf/datenschutz/` | Hilfe und Datenschutzerklärung von „Kalender als PDF“ |
+| `kalender-als-pdf/support/`, `kalender-als-pdf/datenschutz/` | Hilfe und Datenschutzerklärung von „Kalender als PDF“. |
 | `calendar-to-pdf/support/`, `calendar-to-pdf/privacy/` | dasselbe auf Englisch |
 | `bilder/<app>/` | Bilder je App: das gedruckte Blatt und die App, hell und dunkel |
 | `css/fonts.css`, `css/tokens.css`, `css/kreide.css`, `fonts/` | Kreide, unverändert aus `design-system` übernommen. Hier nicht ändern. |
@@ -22,27 +22,9 @@ Gestaltet nach meinem Designschema „Kreide“ (`design-system`, dort `DESIGN.m
 
 Jede App bekommt keine eigene Website, nur einen Eintrag auf der Apps-Seite und zwei Textseiten (Hilfe, Datenschutz), weil der App Store dafür Adressen verlangt.
 
-## Vor dem Veröffentlichen: Daten eintragen
+## Anbieterdaten
 
-Alle Stellen sind rot umrandet. Die Platzhalter heißen überall gleich, also am einfachsten im Editor über den ganzen Ordner suchen und ersetzen:
-
-| Platzhalter | steht in |
-|---|---|
-| `[Vorname Nachname]` | Impressum, alle Datenschutzseiten und die Fußzeile jeder Seite (© 2026 …) |
-| `[Straße Hausnummer]`, `[PLZ Ort]` | Impressum und alle Datenschutzseiten |
-| `[E-Mail-Adresse]` | zusätzlich auf den Hilfe-Seiten (steht je Stelle zweimal: im Text und im `mailto:`-Link) |
-| `[Telefonnummer]` | Impressum |
-| `[USt-IdNr.]`, `[W-IdNr.]` | Impressum – nur eine der beiden Zeilen behalten; den ganzen Abschnitt löschen, wenn es keine der beiden Nummern gibt |
-| `[E-Mail-Anbieter, Sitz]` | `datenschutz.html` und `en/privacy.html`, z. B. „GMX, United Internet AG, Montabaur“ |
-| `[Datenschutzbehörde deines Bundeslands]` | `datenschutz.html` und `en/privacy.html` |
-
-Prüfen, ob noch etwas offen ist (darf nichts mehr ausgeben):
-
-```bash
-grep -rn "\[[A-ZÄÖÜ][^]]*\]" --include="*.html" .
-```
-
-Zum Schluss in `css/seite.css` die Regel `.todo` löschen, dann verschwindet die rote Umrandung.
+Alle Angaben sind eingetragen: Name, Anschrift (virtuelles Büro Postflex in Greven, laut Postflex ladungsfähig fürs Impressum), E-Mail kontakt@kstaut.de, Telefon, USt-IdNr., E-Mail-Anbieter (iCloud Mail, laut MX-Eintrag von kstaut.de) und die zuständige Datenschutzbehörde (Saarland). Ändert sich etwas, in allen HTML-Dateien suchen und ersetzen.
 
 Die Anschrift muss ladungsfähig sein (kein Postfach). Name, Anschrift, Telefon und E-Mail sollten zu den Angaben passen, die bei Apple für den Händlerstatus (Digital Services Act) hinterlegt sind – Apple zeigt sie im App Store ebenfalls an. Die Rechtstexte sind sorgfältig vorbereitet, ersetzen aber keine Rechtsberatung.
 
