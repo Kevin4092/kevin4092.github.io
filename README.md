@@ -15,6 +15,8 @@ Gestaltet nach meinem Designschema „Kreide“ (`design-system`, dort `DESIGN.m
 | `datenschutz.html`, `en/privacy.html` | Datenschutzerklärung der Website; verweist auf die Erklärung jeder App |
 | `kalender-als-pdf/support/`, `kalender-als-pdf/datenschutz/` | Hilfe und Datenschutzerklärung von „Kalender als PDF“. |
 | `calendar-to-pdf/support/`, `calendar-to-pdf/privacy/` | dasselbe auf Englisch |
+| `brief-als-pdf/support/`, `brief-als-pdf/datenschutz/` | Hilfe und Datenschutzerklärung von „Brief“ |
+| `letter-to-pdf/support/`, `letter-to-pdf/privacy/` | dasselbe auf Englisch |
 | `bilder/<app>/` | Bilder je App: das gedruckte Blatt und die App, hell und dunkel |
 | `css/fonts.css`, `css/tokens.css`, `css/kreide.css`, `fonts/` | Kreide, unverändert aus `design-system` übernommen. Hier nicht ändern. |
 | `css/seite.css` | nur die Anordnung dieser Seiten, keine eigenen Farben oder Schriften |
@@ -51,6 +53,14 @@ git push
 | Marketing-URL (freiwillig) | `https://apps.kstaut.de/#kalender-als-pdf` | `https://apps.kstaut.de/en/#calendar-to-pdf` |
 
 Die Seite muss online sein, bevor die App zur Prüfung eingereicht wird.
+
+## Adressen für App Store Connect (Brief)
+
+| | Deutsch | Englisch |
+|---|---|---|
+| Support-URL | `https://apps.kstaut.de/brief-als-pdf/support/` | `https://apps.kstaut.de/letter-to-pdf/support/` |
+| Datenschutz-URL | `https://apps.kstaut.de/brief-als-pdf/datenschutz/` | `https://apps.kstaut.de/letter-to-pdf/privacy/` |
+| Marketing-URL (freiwillig) | `https://apps.kstaut.de/#brief` | `https://apps.kstaut.de/en/#brief` |
 
 ## Wenn die App im App Store ist
 
