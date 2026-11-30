@@ -17,6 +17,8 @@ Gestaltet nach meinem Designschema „Kreide“ (`design-system`, dort `DESIGN.m
 | `calendar-to-pdf/support/`, `calendar-to-pdf/privacy/` | dasselbe auf Englisch |
 | `brief-als-pdf/support/`, `brief-als-pdf/datenschutz/` | Hilfe und Datenschutzerklärung von „Brief als PDF“ (EN: Letter to PDF) |
 | `letter-to-pdf/support/`, `letter-to-pdf/privacy/` | dasselbe auf Englisch |
+| `tourplan/support/`, `tourplan/datenschutz/` | Hilfe und Datenschutzerklärung von „Tourplan“ (EN: Tourplan – Route Planner) |
+| `route-planner/support/`, `route-planner/privacy/` | dasselbe auf Englisch |
 | `bilder/<app>/` | Bilder je App: das gedruckte Blatt und die App, hell und dunkel |
 | `css/fonts.css`, `css/tokens.css`, `css/kreide.css`, `fonts/` | Kreide, unverändert aus `design-system` übernommen. Hier nicht ändern. |
 | `css/seite.css` | nur die Anordnung dieser Seiten, keine eigenen Farben oder Schriften |
@@ -61,6 +63,16 @@ Die Seite muss online sein, bevor die App zur Prüfung eingereicht wird.
 | Support-URL | `https://apps.kstaut.de/brief-als-pdf/support/` | `https://apps.kstaut.de/letter-to-pdf/support/` |
 | Datenschutz-URL | `https://apps.kstaut.de/brief-als-pdf/datenschutz/` | `https://apps.kstaut.de/letter-to-pdf/privacy/` |
 | Marketing-URL (freiwillig) | `https://apps.kstaut.de/#brief` | `https://apps.kstaut.de/en/#brief` |
+
+## Adressen für App Store Connect (Tourplan)
+
+| | Deutsch | Englisch |
+|---|---|---|
+| Support-URL | `https://apps.kstaut.de/tourplan/support/` | `https://apps.kstaut.de/route-planner/support/` |
+| Datenschutz-URL | `https://apps.kstaut.de/tourplan/datenschutz/` | `https://apps.kstaut.de/route-planner/privacy/` |
+| Marketing-URL (freiwillig) | `https://apps.kstaut.de/#tourplan` | `https://apps.kstaut.de/en/#tourplan` |
+
+Tourplan hat nur ein Bildschirmfoto (hell/dunkel, `bilder/tourplan/`, Klasse `shot-einzeln`), für beide Sprachen dasselbe.
 
 ## Wenn die App im App Store ist
 

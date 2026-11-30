@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Help for Tourplan</title>
+  <meta name="description" content="Questions and answers about Tourplan and how to get in touch.">
+  <link rel="canonical" href="https://apps.kstaut.de/route-planner/support/">
+  <link rel="alternate" hreflang="de" href="https://apps.kstaut.de/tourplan/support/">
+  <link rel="alternate" hreflang="en" href="https://apps.kstaut.de/route-planner/support/">
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../css/fonts.css">
+  <link rel="stylesheet" href="../../css/tokens.css">
+  <link rel="stylesheet" href="../../css/kreide.css">
+  <link rel="stylesheet" href="../../css/seite.css">
+</head>
+<body>
+<div class="web">
+<header class="top">
+  <a class="name" href="../../en/" aria-label="apps.kstaut.de, home"><svg class="mark" viewBox="0 0 28 28" width="28" height="28" aria-hidden="true" focusable="false"><rect x="1" y="1" width="11.5" height="11.5" rx="3" fill="currentColor"/><rect x="15.5" y="1" width="11.5" height="11.5" rx="3" fill="currentColor"/><rect x="1" y="15.5" width="11.5" height="11.5" rx="3" fill="currentColor"/><rect x="16.25" y="16.25" width="10" height="10" rx="2.25" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
+  <nav class="words" aria-label="Language"><a href="../../tourplan/support/" lang="de" hreflang="de">Deutsch</a></nav>
+</header>
+
+<main class="text fragen">
+  <a class="word" href="../../en/#tourplan">← All apps</a>
+  <h1 class="display">Help for Tourplan</h1>
+  <p class="lead">The most common questions are answered below. If yours is missing, write to me: <a href="mailto:kontakt@kstaut.de">kontakt@kstaut.de</a></p>
+  <p>Please include your iPhone model and the iOS version. That helps me help you faster.</p>
+
+  <h2 class="h3">What is the fastest way to add stops?</h2>
+  <p>In the Tour tab, type an address or business name into the search field and tap a suggestion; Return adds the first suggestion. For many addresses: “+” › “From Address Book” (multiple selection), “Paste List” (one address per line), “From Contacts” or “Scan Addresses” for parcel labels.</p>
+
+  <h2 class="h3">How do I manage my address book?</h2>
+  <p>Address Book tab: “+” › “New Address” (street, postcode and city, optionally name, phone, note, time at stop, time window) or “Search Address”. When saving, Tourplan checks that Apple Maps finds the address in the city you entered. Swipe to delete (with undo); “More” › “Select” marks several for “Add to Tour” or “Delete”.</p>
+
+  <h2 class="h3">Which CSV format can I import?</h2>
+  <p>One row per address, separated by comma or semicolon. With a header row, street/Straße/address, city/Ort, postcode, house number, name, phone, note, time at stop, earliest/latest and latitude/longitude are recognized; without a header, column 1 is the street and column 2 the city. At most 200 rows per import. The export starts with <code>street,city</code>; further columns follow.</p>
+
+  <h2 class="h3">An address was not found.</h2>
+  <p>In “Paste List” it stays in place for correcting; after a CSV import it is listed in the summary. Add the postcode or city and try again.</p>
+
+  <h2 class="h3">How does optimizing work?</h2>
+  <p>Up to 9 stops, every order is compared using Apple Maps driving times. Up to 200 stops, a fast search optimizes the order and refines it several times with Apple Maps driving times. Time windows and time at stop are taken into account. “Some driving times are estimated” appears when Apple Maps was unreachable or limited requests; optimize again later. “Too late – window ends at …” means that with the calculated order you reach this stop only after its time window has ended, for example because the window is already over today. Check the window or move the stop. You resize the map with the handle below it (drag or tap).</p>
+
+  <h2 class="h3">How do I drive the tour?</h2>
+  <p>“View Route” shows map and timetable, “Start Live Tour” the driving mode with map. “Navigate” opens the next stop in Apple Maps, Google Maps or Waze (Settings › Navigation App). Then tap “Done” or “Skip”.</p>
+
+  <h2 class="h3">How many stops are possible?</h2>
+  <p>Up to 200 per tour. For large tours Apple Maps limits requests; Tourplan then continues with estimated driving times.</p>
+
+  <h2 class="h3">How do I move my data to a new iPhone?</h2>
+  <p>Settings → “Create Backup”, save the file e.g. to iCloud Drive and choose “Restore Backup” on the new iPhone.</p>
+
+  <h2 class="h3">Does it work offline?</h2>
+  <p>The address book and saved tours do. Search and driving times need internet; without a connection Tourplan orders stops by estimated driving times.</p>
+
+  <h2 class="h3">I used an earlier version of Tourplan. How do I get my addresses into this app?</h2>
+  <p>This version is a separate app and cannot read the old app’s data by itself. Export the address book as CSV in the old app (or create a backup, if available) and choose “+” › “Import CSV” in the Address Book here, or “Restore Backup” in Settings.</p>
+
+  <h2 class="h3">Is there a dark mode?</h2>
+  <p>Yes. Settings › “Theme”: same as system, light or dark.</p>
+
+  <h2 class="h3">Which devices are supported?</h2>
+  <p>iPhone with iOS 17 or later.</p>
+
+  <h2 class="h3">How do I delete my data?</h2>
+  <p>Settings › “Delete All Data”, or remove the app.</p>
+
+  <h2 class="h3">Can I get a refund?</h2>
+  <p>Apple handles the purchase, so refunds go through Apple as well: select the purchase at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a> and request a refund.</p>
+
+  <h2 class="h3">Where can I read what happens to my data?</h2>
+  <p>In the <a href="../privacy/">app’s privacy policy</a>. In short: your tours and address book stay on your device.</p>
+</main>
+
+<footer class="end">
+  <span>© 2026 Kevin Staut</span>
+  <a href="../../impressum.html">Legal notice (German)</a>
+  <a href="../../en/privacy.html">Privacy</a>
+</footer>
+</div>
+</body>
+</html>
