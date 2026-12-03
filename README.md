@@ -17,7 +17,7 @@ Gestaltet nach meinem Designschema „Kreide“ (`design-system`, dort `DESIGN.m
 | `calendar-to-pdf/support/`, `calendar-to-pdf/privacy/` | dasselbe auf Englisch |
 | `brief-als-pdf/support/`, `brief-als-pdf/datenschutz/` | Hilfe und Datenschutzerklärung von „Brief als PDF“ (EN: Letter to PDF) |
 | `letter-to-pdf/support/`, `letter-to-pdf/privacy/` | dasselbe auf Englisch |
-| `tourplan/support/`, `tourplan/datenschutz/` | Hilfe und Datenschutzerklärung von „Tourplan“ (EN: Tourplan – Route Planner) |
+| `tourplan/support/`, `tourplan/datenschutz/` | Hilfe und Datenschutzerklärung von „Tourplan“ (im Store „Tourplan – Stopp für Stopp“, EN „Tourplan – Stop by Stop“) |
 | `route-planner/support/`, `route-planner/privacy/` | dasselbe auf Englisch |
 | `bilder/<app>/` | Bilder je App: das gedruckte Blatt und die App, hell und dunkel |
 | `css/fonts.css`, `css/tokens.css`, `css/kreide.css`, `fonts/` | Kreide, unverändert aus `design-system` übernommen. Hier nicht ändern. |
