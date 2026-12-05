@@ -19,6 +19,10 @@ Gestaltet nach meinem Designschema „Kreide“ (`design-system`, dort `DESIGN.m
 | `letter-to-pdf/support/`, `letter-to-pdf/privacy/` | dasselbe auf Englisch |
 | `tourplan/support/`, `tourplan/datenschutz/` | Hilfe und Datenschutzerklärung von „Tourplan“ (im Store „Tourplan – Stopp für Stopp“, EN „Tourplan – Stop by Stop“) |
 | `route-planner/support/`, `route-planner/privacy/` | dasselbe auf Englisch |
+| `watched-filme-serien/support/`, `watched-filme-serien/datenschutz/` | Hilfe und Datenschutzerklärung von „Watched“ (im Store „Watched – Filme & Serien“, EN „Watched – Movies & TV Shows“) |
+| `watched-movies-shows/support/`, `watched-movies-shows/privacy/` | dasselbe auf Englisch |
+| `dart-spielstand/support/`, `dart-spielstand/datenschutz/` | Hilfe und Datenschutzerklärung von „Dart“ (im Store „Dart – Spielstand“, EN „Dart – Scoreboard“) |
+| `dart-scoreboard/support/`, `dart-scoreboard/privacy/` | dasselbe auf Englisch |
 | `bilder/<app>/` | Bilder je App: das gedruckte Blatt und die App, hell und dunkel |
 | `css/fonts.css`, `css/tokens.css`, `css/kreide.css`, `fonts/` | Kreide, unverändert aus `design-system` übernommen. Hier nicht ändern. |
 | `css/seite.css` | nur die Anordnung dieser Seiten, keine eigenen Farben oder Schriften |
@@ -73,6 +77,26 @@ Die Seite muss online sein, bevor die App zur Prüfung eingereicht wird.
 | Marketing-URL (freiwillig) | `https://apps.kstaut.de/#tourplan` | `https://apps.kstaut.de/en/#tourplan` |
 
 Tourplan hat nur ein Bildschirmfoto (hell/dunkel, `bilder/tourplan/`, Klasse `shot-einzeln`), für beide Sprachen dasselbe.
+
+## Adressen für App Store Connect (Watched)
+
+| | Deutsch | Englisch |
+|---|---|---|
+| Support-URL | `https://apps.kstaut.de/watched-filme-serien/support/` | `https://apps.kstaut.de/watched-movies-shows/support/` |
+| Datenschutz-URL | `https://apps.kstaut.de/watched-filme-serien/datenschutz/` | `https://apps.kstaut.de/watched-movies-shows/privacy/` |
+| Marketing-URL (freiwillig) | `https://apps.kstaut.de/#watched` | `https://apps.kstaut.de/en/#watched` |
+
+Bild: `bilder/watched/` (hell: Filmliste, dunkel: Serienliste, deutsche Oberfläche, für beide Sprachen dasselbe).
+
+## Adressen für App Store Connect (Dart)
+
+| | Deutsch | Englisch |
+|---|---|---|
+| Support-URL | `https://apps.kstaut.de/dart-spielstand/support/` | `https://apps.kstaut.de/dart-scoreboard/support/` |
+| Datenschutz-URL | `https://apps.kstaut.de/dart-spielstand/datenschutz/` | `https://apps.kstaut.de/dart-scoreboard/privacy/` |
+| Marketing-URL (freiwillig) | `https://apps.kstaut.de/#dart` | `https://apps.kstaut.de/en/#dart` |
+
+Bild: `bilder/dart/` (hell: 501, dunkel: Cricket, deutsche Oberfläche, für beide Sprachen dasselbe).
 
 ## Wenn die App im App Store ist
 
