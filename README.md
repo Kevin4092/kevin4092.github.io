@@ -23,6 +23,8 @@ Gestaltet nach meinem Designschema „Kreide“ (`design-system`, dort `DESIGN.m
 | `watched-movies-shows/support/`, `watched-movies-shows/privacy/` | dasselbe auf Englisch |
 | `dart-spielstand/support/`, `dart-spielstand/datenschutz/` | Hilfe und Datenschutzerklärung von „Dart“ (im Store „Dart – Spielstand“, EN „Dart – Scoreboard“) |
 | `dart-scoreboard/support/`, `dart-scoreboard/privacy/` | dasselbe auf Englisch |
+| `framely-bildschirmfotos/support/`, `framely-bildschirmfotos/datenschutz/` | Hilfe und Datenschutzerklärung von „Framely“ (Mac-App) |
+| `framely-screenshots/support/`, `framely-screenshots/privacy/` | dasselbe auf Englisch |
 | `bilder/<app>/` | Bilder je App: das gedruckte Blatt und die App, hell und dunkel |
 | `css/fonts.css`, `css/tokens.css`, `css/kreide.css`, `fonts/` | Kreide, unverändert aus `design-system` übernommen. Hier nicht ändern. |
 | `css/seite.css` | nur die Anordnung dieser Seiten, keine eigenen Farben oder Schriften |
@@ -97,6 +99,16 @@ Bild: `bilder/watched/` (hell: Filmliste, dunkel: Serienliste, deutsche Oberflä
 | Marketing-URL (freiwillig) | `https://apps.kstaut.de/#dart` | `https://apps.kstaut.de/en/#dart` |
 
 Bild: `bilder/dart/` (hell: 501, dunkel: Cricket, deutsche Oberfläche, für beide Sprachen dasselbe).
+
+## Adressen für App Store Connect (Framely)
+
+| | Deutsch | Englisch |
+|---|---|---|
+| Support-URL | `https://apps.kstaut.de/framely-bildschirmfotos/support/` | `https://apps.kstaut.de/framely-screenshots/support/` |
+| Datenschutz-URL | `https://apps.kstaut.de/framely-bildschirmfotos/datenschutz/` | `https://apps.kstaut.de/framely-screenshots/privacy/` |
+| Marketing-URL (freiwillig) | `https://apps.kstaut.de/#framely` | `https://apps.kstaut.de/en/#framely` |
+
+Framely ist eine Mac-App (Mac App Store, 8,99 €). Der Eintrag hat noch kein Bild; die Store-Zeile ist auskommentiert und enthält `idXXXXXXXXXX` als Platzhalter für die App-ID.
 
 ## Wenn die App im App Store ist
 
