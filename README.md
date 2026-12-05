@@ -10,7 +10,7 @@ Gestaltet nach meinem Designschema „Kreide“ (`design-system`, dort `DESIGN.m
 
 | Datei | Zweck |
 |---|---|
-| `index.html`, `en/index.html` | Apps-Seite (Deutsch, Englisch). Eine App = ein `<article class="app">`. |
+| `index.html`, `en/index.html` | Apps-Seite (Deutsch, Englisch). Eine App = ein `<article class="app">`, in der Gruppe ihres Geräts (`#ios` oder `#mac`). Die Reiter darüber sind Sprungmarken, ohne Skript; die Zahl im Reiter von Hand anpassen. |
 | `impressum.html` | Impressum für die Website und alle Apps |
 | `datenschutz.html`, `en/privacy.html` | Datenschutzerklärung der Website; verweist auf die Erklärung jeder App |
 | `kalender-als-pdf/support/`, `kalender-als-pdf/datenschutz/` | Hilfe und Datenschutzerklärung von „Kalender als PDF“. |
