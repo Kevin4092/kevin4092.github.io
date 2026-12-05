@@ -23,7 +23,7 @@ Gestaltet nach meinem Designschema „Kreide“ (`design-system`, dort `DESIGN.m
 | `watched-movies-shows/support/`, `watched-movies-shows/privacy/` | dasselbe auf Englisch |
 | `dart-spielstand/support/`, `dart-spielstand/datenschutz/` | Hilfe und Datenschutzerklärung von „Dart“ (im Store „Dart – Spielstand“, EN „Dart – Scoreboard“) |
 | `dart-scoreboard/support/`, `dart-scoreboard/privacy/` | dasselbe auf Englisch |
-| `framely-bildschirmfotos/support/`, `framely-bildschirmfotos/datenschutz/` | Hilfe und Datenschutzerklärung von „Framely“ (Mac-App) |
+| `framely-bildschirmfotos/support/`, `framely-bildschirmfotos/datenschutz/` | Hilfe und Datenschutzerklärung von „Framely“ (Mac-App; im Store „Framely – Screenshot-Editor“, EN „Framely – Screenshot & Markup“) |
 | `framely-screenshots/support/`, `framely-screenshots/privacy/` | dasselbe auf Englisch |
 | `bilder/<app>/` | Bilder je App: das gedruckte Blatt und die App, hell und dunkel |
 | `css/fonts.css`, `css/tokens.css`, `css/kreide.css`, `fonts/` | Kreide, unverändert aus `design-system` übernommen. Hier nicht ändern. |
