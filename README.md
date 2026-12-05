@@ -25,7 +25,7 @@ Gestaltet nach meinem Designschema „Kreide“ (`design-system`, dort `DESIGN.m
 | `dart-scoreboard/support/`, `dart-scoreboard/privacy/` | dasselbe auf Englisch |
 | `framely-bildschirmfotos/support/`, `framely-bildschirmfotos/datenschutz/` | Hilfe und Datenschutzerklärung von „Framely“ (Mac-App; im Store „Framely – Screenshot-Editor“, EN „Framely – Screenshot & Markup“) |
 | `framely-screenshots/support/`, `framely-screenshots/privacy/` | dasselbe auf Englisch |
-| `bilder/<app>/` | Bilder je App: das gedruckte Blatt und die App, hell und dunkel |
+| `bilder/<app>/` | Ein Bild je App im Stil der Store-Grafiken: `de-hell`, `de-dunkel`, `en-hell`, `en-dunkel` (WebP, 1200 × 1000, durchsichtig) |
 | `css/fonts.css`, `css/tokens.css`, `css/kreide.css`, `fonts/` | Kreide, unverändert aus `design-system` übernommen. Hier nicht ändern. |
 | `css/seite.css` | nur die Anordnung dieser Seiten, keine eigenen Farben oder Schriften |
 | `favicon.svg` | Symbol im Browser-Reiter |
@@ -78,7 +78,7 @@ Die Seite muss online sein, bevor die App zur Prüfung eingereicht wird.
 | Datenschutz-URL | `https://apps.kstaut.de/tourplan/datenschutz/` | `https://apps.kstaut.de/route-planner/privacy/` |
 | Marketing-URL (freiwillig) | `https://apps.kstaut.de/#tourplan` | `https://apps.kstaut.de/en/#tourplan` |
 
-Tourplan hat nur ein Bildschirmfoto (hell/dunkel, `bilder/tourplan/`, Klasse `shot-einzeln`), für beide Sprachen dasselbe.
+Bild: `bilder/tourplan/` (hell: Tour planen und Route, dunkel: Route und Live-Tour).
 
 ## Adressen für App Store Connect (Watched)
 
@@ -88,7 +88,7 @@ Tourplan hat nur ein Bildschirmfoto (hell/dunkel, `bilder/tourplan/`, Klasse `sh
 | Datenschutz-URL | `https://apps.kstaut.de/watched-filme-serien/datenschutz/` | `https://apps.kstaut.de/watched-movies-shows/privacy/` |
 | Marketing-URL (freiwillig) | `https://apps.kstaut.de/#watched` | `https://apps.kstaut.de/en/#watched` |
 
-Bild: `bilder/watched/` (hell: Filmliste, dunkel: Serienliste, deutsche Oberfläche, für beide Sprachen dasselbe).
+Bild: `bilder/watched/` (hell: Merkliste und Filme, dunkel: Filme und Serien).
 
 ## Adressen für App Store Connect (Dart)
 
@@ -98,7 +98,7 @@ Bild: `bilder/watched/` (hell: Filmliste, dunkel: Serienliste, deutsche Oberflä
 | Datenschutz-URL | `https://apps.kstaut.de/dart-spielstand/datenschutz/` | `https://apps.kstaut.de/dart-scoreboard/privacy/` |
 | Marketing-URL (freiwillig) | `https://apps.kstaut.de/#dart` | `https://apps.kstaut.de/en/#dart` |
 
-Bild: `bilder/dart/` (hell: 501, dunkel: Cricket, deutsche Oberfläche, für beide Sprachen dasselbe).
+Bild: `bilder/dart/` (hell: Statistik und 501, dunkel: Rund um die Uhr und Cricket).
 
 ## Adressen für App Store Connect (Framely)
 
@@ -108,7 +108,7 @@ Bild: `bilder/dart/` (hell: 501, dunkel: Cricket, deutsche Oberfläche, für bei
 | Datenschutz-URL | `https://apps.kstaut.de/framely-bildschirmfotos/datenschutz/` | `https://apps.kstaut.de/framely-screenshots/privacy/` |
 | Marketing-URL (freiwillig) | `https://apps.kstaut.de/#framely` | `https://apps.kstaut.de/en/#framely` |
 
-Framely ist eine Mac-App (Mac App Store, 8,99 €). Der Eintrag hat noch kein Bild; die Store-Zeile ist auskommentiert und enthält `idXXXXXXXXXX` als Platzhalter für die App-ID.
+Framely ist eine Mac-App (Mac App Store, 8,99 €). Bild: `bilder/framely/` (Editor-Fenster). Die Store-Zeile ist auskommentiert und enthält `idXXXXXXXXXX` als Platzhalter für die App-ID.
 
 ## Wenn die App im App Store ist
 
@@ -119,9 +119,9 @@ In `index.html` und `en/index.html` beim Eintrag die Zeile mit „Erscheint in K
 1. In `index.html` und `en/index.html` den Block `<article class="app">` kopieren und anpassen.
 2. Den Ordner `kalender-als-pdf` (bzw. `calendar-to-pdf`) kopieren und Hilfe und Datenschutz anpassen.
 3. In `datenschutz.html` und `en/privacy.html` unter „Meine Apps“ eine Zeile ergänzen.
-4. Die Bilder nach `bilder/<app>/` legen: eine Seite aus der App und ein Bildschirmfoto, hell und dunkel.
+4. Das Bild erzeugen: in `appstore/_release/webseite-bilder/gen.py` die App in `APPS` ergänzen und `/usr/bin/python3 gen.py <app>` aufrufen. Es nimmt die Rohbilder der Store-Grafiken (`appstore/_release/<app>/screenshots/grafik/assets/`) und legt die vier Fassungen nach `bilder/<app>/`.
 
-Die Bilder von „Kalender als PDF“ erzeugt `appstore/_release/calendarpdf/screenshots/grafik/gen.py web`.
+Alle Bilder haben dasselbe Format: Geräte mit Rahmen, unten angeschnitten, ohne Überschrift, Hintergrund durchsichtig. Die Fläche dahinter kommt aus `css/seite.css`. Der Text je App ist ein kurzer Absatz; „ohne Abo, ohne Werbung“ steht schon oben auf der Seite und wird nicht wiederholt.
 
 ## Wenn sich das Designschema ändert
 

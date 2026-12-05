@@ -29,13 +29,10 @@
 .acts .tag { margin-right: 6px; }
 .acts .pair { display: flex; gap: 10px; }   /* Hilfe und Datenschutz bleiben beim Umbrechen zusammen */
 
-/* Bild zur App: das gedruckte Blatt und die App, nebeneinander auf einer Fläche. Ohne Schatten. */
-.shot { display: grid; grid-template-columns: minmax(0, 15fr) minmax(0, 8fr); gap: 20px; align-items: end; padding: 24px; border-radius: var(--r-l); background: var(--wash-1); }
+/* Bild zur App: ein Bild je App im Stil der App-Store-Grafiken (Geräte mit Rahmen, unten angeschnitten),
+   durchsichtig auf einer ruhigen Fläche. Erzeugt mit appstore/_release/webseite-bilder/gen.py. */
+.shot { display: block; overflow: hidden; border-radius: var(--r-l); background: var(--wash-1); }
 .shot img { display: block; width: 100%; height: auto; }
-.shot .screen { border-radius: var(--r-m); }
-/* Nur ein Bildschirmfoto (ohne gedrucktes Blatt): in der Breite der App-Spalte, mittig. */
-.shot-einzeln { grid-template-columns: minmax(0, 1fr); justify-items: center; align-items: center; }
-.shot-einzeln .screen { width: min(100%, 300px); }
 
 /* ---------- Reiter: iPhone und iPad / Mac ---------- */
 /* Ohne Skript: die Reiter sind Sprungmarken (#ios, #mac). Sichtbar ist die iPhone-Gruppe, außer die Adresse
@@ -82,7 +79,6 @@
   .hero { padding: 32px 0 64px; }
   .app { grid-template-columns: minmax(0, 1fr); gap: 32px; padding: 48px 0; }
   .app h2, .text .display { font-size: var(--fs-30); letter-spacing: -0.03em; line-height: 1.12; }
-  .shot { padding: 16px; gap: 12px; }
   .text { padding-top: 24px; }
 }
 
