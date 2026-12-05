@@ -10,13 +10,21 @@ Gestaltet nach meinem Designschema „Kreide“ (`design-system`, dort `DESIGN.m
 
 | Datei | Zweck |
 |---|---|
-| `index.html`, `en/index.html` | Apps-Seite (Deutsch, Englisch). Eine App = ein `<article class="app">`. |
+| `index.html`, `en/index.html` | Apps-Seite (Deutsch, Englisch). Eine App = ein `<article class="app">`, in der Gruppe ihres Geräts (`#ios` oder `#mac`). Die Reiter darüber sind Sprungmarken, ohne Skript; die Zahl im Reiter von Hand anpassen. |
 | `impressum.html` | Impressum für die Website und alle Apps |
 | `datenschutz.html`, `en/privacy.html` | Datenschutzerklärung der Website; verweist auf die Erklärung jeder App |
 | `kalender-als-pdf/support/`, `kalender-als-pdf/datenschutz/` | Hilfe und Datenschutzerklärung von „Kalender als PDF“. |
 | `calendar-to-pdf/support/`, `calendar-to-pdf/privacy/` | dasselbe auf Englisch |
 | `brief-als-pdf/support/`, `brief-als-pdf/datenschutz/` | Hilfe und Datenschutzerklärung von „Brief als PDF“ (EN: Letter to PDF) |
 | `letter-to-pdf/support/`, `letter-to-pdf/privacy/` | dasselbe auf Englisch |
+| `tourplan/support/`, `tourplan/datenschutz/` | Hilfe und Datenschutzerklärung von „Tourplan“ (im Store „Tourplan – Stopp für Stopp“, EN „Tourplan – Stop by Stop“) |
+| `route-planner/support/`, `route-planner/privacy/` | dasselbe auf Englisch |
+| `watched-filme-serien/support/`, `watched-filme-serien/datenschutz/` | Hilfe und Datenschutzerklärung von „Watched“ (im Store „Watched – Filme & Serien“, EN „Watched – Movies & TV Shows“) |
+| `watched-movies-shows/support/`, `watched-movies-shows/privacy/` | dasselbe auf Englisch |
+| `dart-spielstand/support/`, `dart-spielstand/datenschutz/` | Hilfe und Datenschutzerklärung von „Dart“ (im Store „Dart – Spielstand“, EN „Dart – Scoreboard“) |
+| `dart-scoreboard/support/`, `dart-scoreboard/privacy/` | dasselbe auf Englisch |
+| `framely-bildschirmfotos/support/`, `framely-bildschirmfotos/datenschutz/` | Hilfe und Datenschutzerklärung von „Framely“ (Mac-App; im Store „Framely – Screenshot-Editor“, EN „Framely – Screenshot & Markup“) |
+| `framely-screenshots/support/`, `framely-screenshots/privacy/` | dasselbe auf Englisch |
 | `bilder/<app>/` | Bilder je App: das gedruckte Blatt und die App, hell und dunkel |
 | `css/fonts.css`, `css/tokens.css`, `css/kreide.css`, `fonts/` | Kreide, unverändert aus `design-system` übernommen. Hier nicht ändern. |
 | `css/seite.css` | nur die Anordnung dieser Seiten, keine eigenen Farben oder Schriften |
@@ -61,6 +69,46 @@ Die Seite muss online sein, bevor die App zur Prüfung eingereicht wird.
 | Support-URL | `https://apps.kstaut.de/brief-als-pdf/support/` | `https://apps.kstaut.de/letter-to-pdf/support/` |
 | Datenschutz-URL | `https://apps.kstaut.de/brief-als-pdf/datenschutz/` | `https://apps.kstaut.de/letter-to-pdf/privacy/` |
 | Marketing-URL (freiwillig) | `https://apps.kstaut.de/#brief` | `https://apps.kstaut.de/en/#brief` |
+
+## Adressen für App Store Connect (Tourplan)
+
+| | Deutsch | Englisch |
+|---|---|---|
+| Support-URL | `https://apps.kstaut.de/tourplan/support/` | `https://apps.kstaut.de/route-planner/support/` |
+| Datenschutz-URL | `https://apps.kstaut.de/tourplan/datenschutz/` | `https://apps.kstaut.de/route-planner/privacy/` |
+| Marketing-URL (freiwillig) | `https://apps.kstaut.de/#tourplan` | `https://apps.kstaut.de/en/#tourplan` |
+
+Tourplan hat nur ein Bildschirmfoto (hell/dunkel, `bilder/tourplan/`, Klasse `shot-einzeln`), für beide Sprachen dasselbe.
+
+## Adressen für App Store Connect (Watched)
+
+| | Deutsch | Englisch |
+|---|---|---|
+| Support-URL | `https://apps.kstaut.de/watched-filme-serien/support/` | `https://apps.kstaut.de/watched-movies-shows/support/` |
+| Datenschutz-URL | `https://apps.kstaut.de/watched-filme-serien/datenschutz/` | `https://apps.kstaut.de/watched-movies-shows/privacy/` |
+| Marketing-URL (freiwillig) | `https://apps.kstaut.de/#watched` | `https://apps.kstaut.de/en/#watched` |
+
+Bild: `bilder/watched/` (hell: Filmliste, dunkel: Serienliste, deutsche Oberfläche, für beide Sprachen dasselbe).
+
+## Adressen für App Store Connect (Dart)
+
+| | Deutsch | Englisch |
+|---|---|---|
+| Support-URL | `https://apps.kstaut.de/dart-spielstand/support/` | `https://apps.kstaut.de/dart-scoreboard/support/` |
+| Datenschutz-URL | `https://apps.kstaut.de/dart-spielstand/datenschutz/` | `https://apps.kstaut.de/dart-scoreboard/privacy/` |
+| Marketing-URL (freiwillig) | `https://apps.kstaut.de/#dart` | `https://apps.kstaut.de/en/#dart` |
+
+Bild: `bilder/dart/` (hell: 501, dunkel: Cricket, deutsche Oberfläche, für beide Sprachen dasselbe).
+
+## Adressen für App Store Connect (Framely)
+
+| | Deutsch | Englisch |
+|---|---|---|
+| Support-URL | `https://apps.kstaut.de/framely-bildschirmfotos/support/` | `https://apps.kstaut.de/framely-screenshots/support/` |
+| Datenschutz-URL | `https://apps.kstaut.de/framely-bildschirmfotos/datenschutz/` | `https://apps.kstaut.de/framely-screenshots/privacy/` |
+| Marketing-URL (freiwillig) | `https://apps.kstaut.de/#framely` | `https://apps.kstaut.de/en/#framely` |
+
+Framely ist eine Mac-App (Mac App Store, 8,99 €). Der Eintrag hat noch kein Bild; die Store-Zeile ist auskommentiert und enthält `idXXXXXXXXXX` als Platzhalter für die App-ID.
 
 ## Wenn die App im App Store ist
 

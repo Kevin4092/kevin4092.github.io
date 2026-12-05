@@ -33,6 +33,24 @@
 .shot { display: grid; grid-template-columns: minmax(0, 15fr) minmax(0, 8fr); gap: 20px; align-items: end; padding: 24px; border-radius: var(--r-l); background: var(--wash-1); }
 .shot img { display: block; width: 100%; height: auto; }
 .shot .screen { border-radius: var(--r-m); }
+/* Nur ein Bildschirmfoto (ohne gedrucktes Blatt): in der Breite der App-Spalte, mittig. */
+.shot-einzeln { grid-template-columns: minmax(0, 1fr); justify-items: center; align-items: center; }
+.shot-einzeln .screen { width: min(100%, 300px); }
+
+/* ---------- Reiter: iPhone und iPad / Mac ---------- */
+/* Ohne Skript: die Reiter sind Sprungmarken (#ios, #mac). Sichtbar ist die iPhone-Gruppe, außer die Adresse
+   zeigt auf die Mac-Gruppe oder eine App darin (#mac, #framely). */
+.reiter .tabs { margin-bottom: 8px; }
+.reiter .tab { display: inline-flex; align-items: center; height: 44px; font-size: var(--fs-16); }
+.reiter .gruppe { scroll-margin-top: 60px; }
+.reiter .gruppe > .app:first-of-type { border-top: 0; }
+.reiter .tab-ios, .reiter:has(.gruppe-mac:target, .gruppe-mac :target) .tab-mac { color: var(--ink); }
+.reiter .tab-ios::after, .reiter:has(.gruppe-mac:target, .gruppe-mac :target) .tab-mac::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 2px; background: var(--ink); }
+.reiter:has(.gruppe-mac:target, .gruppe-mac :target) .tab-ios { color: var(--ink-2); }
+.reiter:has(.gruppe-mac:target, .gruppe-mac :target) .tab-ios::after { content: none; }
+.gruppe-mac { display: none; }
+.reiter:has(.gruppe-mac:target, .gruppe-mac :target) .gruppe-ios { display: none; }
+.reiter:has(.gruppe-mac:target, .gruppe-mac :target) .gruppe-mac { display: block; }
 
 .more { padding-top: 32px; border-top: 1px solid var(--line); color: var(--ink-2); }
 
@@ -53,6 +71,7 @@
 
 @media (hover: hover) and (pointer: fine) {
   .end a:hover { color: var(--ink); }
+  .reiter .tab:hover { color: var(--ink); }
   .text p a:hover, .text li a:hover, .text address a:hover { text-decoration-color: var(--ink); }
 }
 
