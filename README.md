@@ -98,7 +98,7 @@ Bild: `bilder/watched/` (hell: Merkliste und Filme, dunkel: Filme und Serien).
 | Datenschutz-URL | `https://apps.kstaut.de/dart-spielstand/datenschutz/` | `https://apps.kstaut.de/dart-scoreboard/privacy/` |
 | Marketing-URL (freiwillig) | `https://apps.kstaut.de/#dart` | `https://apps.kstaut.de/en/#dart` |
 
-Bild: `bilder/dart/` (hell: Statistik und 501, dunkel: Rund um die Uhr und Cricket).
+Bild: `bilder/dart/` (nur 501: Eingabe Dart für Dart und Zahlenfeld, hell und dunkel; eigene Aufnahmen mit `appstore/_release/webseite-bilder/aufnehmen-dart.sh`).
 
 ## Adressen für App Store Connect (Framely)
 
@@ -108,7 +108,7 @@ Bild: `bilder/dart/` (hell: Statistik und 501, dunkel: Rund um die Uhr und Crick
 | Datenschutz-URL | `https://apps.kstaut.de/framely-bildschirmfotos/datenschutz/` | `https://apps.kstaut.de/framely-screenshots/privacy/` |
 | Marketing-URL (freiwillig) | `https://apps.kstaut.de/#framely` | `https://apps.kstaut.de/en/#framely` |
 
-Framely ist eine Mac-App (Mac App Store, 8,99 €). Bild: `bilder/framely/` (Editor-Fenster). Die Store-Zeile ist auskommentiert und enthält `idXXXXXXXXXX` als Platzhalter für die App-ID.
+Framely ist eine Mac-App (Mac App Store, 8,99 €). Bild: `bilder/framely/` (Editor-Fenster mit einer kurzen Anleitung: Zwei-Faktor-Anmeldung einschalten). Die Store-Zeile ist auskommentiert und enthält `idXXXXXXXXXX` als Platzhalter für die App-ID.
 
 ## Wenn die App im App Store ist
 
