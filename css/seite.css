@@ -36,7 +36,7 @@
 
 /* ---------- Reiter: iPhone und iPad / Mac ---------- */
 /* Ohne Skript: die Reiter sind Sprungmarken (#ios, #mac). Sichtbar ist die iPhone-Gruppe, außer die Adresse
-   zeigt auf die Mac-Gruppe oder eine App darin (#mac, #framely). */
+   zeigt auf die Mac-Gruppe oder eine App darin (#mac, #markover). */
 .reiter .tabs { margin-bottom: 8px; }
 .reiter .tab { display: inline-flex; align-items: center; height: 44px; font-size: var(--fs-16); }
 .reiter .gruppe { scroll-margin-top: 60px; }

@@ -23,8 +23,8 @@ Gestaltet nach meinem Designschema „Kreide“ (`design-system`, dort `DESIGN.m
 | `watched-movies-shows/support/`, `watched-movies-shows/privacy/` | dasselbe auf Englisch |
 | `dart-spielstand/support/`, `dart-spielstand/datenschutz/` | Hilfe und Datenschutzerklärung von „Dart“ (im Store „Dart – Spielstand“, EN „Dart – Scoreboard“) |
 | `dart-scoreboard/support/`, `dart-scoreboard/privacy/` | dasselbe auf Englisch |
-| `framely-bildschirmfotos/support/`, `framely-bildschirmfotos/datenschutz/` | Hilfe und Datenschutzerklärung von „Framely“ (Mac-App; im Store „Framely – Screenshot-Editor“, EN „Framely – Screenshot & Markup“) |
-| `framely-screenshots/support/`, `framely-screenshots/privacy/` | dasselbe auf Englisch |
+| `markover-bildschirmfotos/support/`, `markover-bildschirmfotos/datenschutz/` | Hilfe und Datenschutzerklärung von „Markover“ (Mac-App; im Store „Markover – Screenshot-Editor“, EN „Markover – Screenshot Editor“) |
+| `markover-screenshots/support/`, `markover-screenshots/privacy/` | dasselbe auf Englisch |
 | `bilder/<app>/` | Ein Bild je App im Stil der Store-Grafiken: `de-hell`, `de-dunkel`, `en-hell`, `en-dunkel` (WebP, 1200 × 1000, durchsichtig) |
 | `css/fonts.css`, `css/tokens.css`, `css/kreide.css`, `fonts/` | Kreide, unverändert aus `design-system` übernommen. Hier nicht ändern. |
 | `css/seite.css` | nur die Anordnung dieser Seiten, keine eigenen Farben oder Schriften |
@@ -100,15 +100,15 @@ Bild: `bilder/watched/` (hell: Merkliste und Filme, dunkel: Filme und Serien).
 
 Bild: `bilder/dart/` (nur 501: Eingabe Dart für Dart und Zahlenfeld, hell und dunkel; eigene Aufnahmen mit `appstore/_release/webseite-bilder/aufnehmen-dart.sh`).
 
-## Adressen für App Store Connect (Framely)
+## Adressen für App Store Connect (Markover)
 
 | | Deutsch | Englisch |
 |---|---|---|
-| Support-URL | `https://apps.kstaut.de/framely-bildschirmfotos/support/` | `https://apps.kstaut.de/framely-screenshots/support/` |
-| Datenschutz-URL | `https://apps.kstaut.de/framely-bildschirmfotos/datenschutz/` | `https://apps.kstaut.de/framely-screenshots/privacy/` |
-| Marketing-URL (freiwillig) | `https://apps.kstaut.de/#framely` | `https://apps.kstaut.de/en/#framely` |
+| Support-URL | `https://apps.kstaut.de/markover-bildschirmfotos/support/` | `https://apps.kstaut.de/markover-screenshots/support/` |
+| Datenschutz-URL | `https://apps.kstaut.de/markover-bildschirmfotos/datenschutz/` | `https://apps.kstaut.de/markover-screenshots/privacy/` |
+| Marketing-URL (freiwillig) | `https://apps.kstaut.de/#markover` | `https://apps.kstaut.de/en/#markover` |
 
-Framely ist eine Mac-App (Mac App Store, 8,99 €). Bild: `bilder/framely/` (Editor-Fenster mit einer kurzen Anleitung: Zwei-Faktor-Anmeldung einschalten). Die Store-Zeile ist auskommentiert und enthält `idXXXXXXXXXX` als Platzhalter für die App-ID.
+Markover ist eine Mac-App (Mac App Store, 8,99 €). Bild: `bilder/markover/` (Editor-Fenster mit einer kurzen Anleitung: Zwei-Faktor-Anmeldung einschalten). Die Store-Zeile ist auskommentiert und enthält `idXXXXXXXXXX` als Platzhalter für die App-ID.
 
 ## Wenn die App im App Store ist
 
