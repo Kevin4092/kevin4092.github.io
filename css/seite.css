@@ -15,41 +15,45 @@
 .end a { transition: color 150ms ease; }
 .end a[aria-current] { color: var(--ink); font-weight: 500; }
 
-/* ---------- Apps-Seite: eine große Aussage, darunter ein Eintrag je App ---------- */
+/* ---------- Apps-Seite: eine große Aussage, darunter eine Kachel je App ---------- */
 /* Nur auf Webseiten darf der Seitentitel größer werden als 46 Pixel, bis höchstens 72. */
-.hero { padding: 72px 0 96px; }
+.hero { padding: 56px 0 64px; }
 .hero h1 { max-width: 12ch; font-size: clamp(2.875rem, 5.4vw, 4.5rem); font-weight: 500; letter-spacing: -0.04em; line-height: 1; text-wrap: balance; }
 .hero p { max-width: 46ch; margin-top: 22px; color: var(--ink-2); font-size: var(--fs-18); }
 
-.app { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 80px; align-items: center; padding: 64px 0; border-top: 1px solid var(--line); }
-.app h2 { font-size: var(--fs-46); font-weight: 500; letter-spacing: -0.035em; line-height: 1.05; text-wrap: balance; }
-.app p { max-width: 44ch; margin-top: 16px; color: var(--ink-2); font-size: var(--fs-18); }
-.app .facts { margin-top: 28px; color: var(--ink-3); font-size: var(--fs-14); }
-.acts { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 12px; }
-.acts .tag { margin-right: 6px; }
-.acts .pair { display: flex; gap: 10px; }   /* Hilfe und Datenschutz bleiben beim Umbrechen zusammen */
+/* Kacheln: drei Apps nebeneinander. Oben das Bild auf einer ruhigen Fläche, darunter Name, Text und
+   Aktionen frei auf dem Grund (keine Fläche in der Fläche). Im HTML steht der Text vor dem Bild,
+   damit Vorleseprogramme mit dem Namen beginnen; gezeigt wird das Bild zuerst. */
+.gruppe { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 56px 32px; padding-top: 32px; }
+.app { display: flex; flex-direction: column; scroll-margin-top: 24px; }
+.app > div { display: flex; flex: 1; flex-direction: column; }
+.app h2 { font-size: var(--fs-22); font-weight: 500; letter-spacing: -0.02em; line-height: 1.25; text-wrap: balance; }
+.app p { margin-top: 8px; color: var(--ink-2); }
+.app .facts { margin-top: 12px; color: var(--ink-3); font-size: var(--fs-14); }
+/* Die Aktionen stehen am unteren Rand der Kachel, damit sie in einer Reihe auf gleicher Höhe liegen. */
+.acts { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 16px; min-height: var(--h-m); margin-top: auto; padding-top: 16px; }
+.acts .pair { display: flex; gap: 16px; }   /* Hilfe und Datenschutz bleiben beim Umbrechen zusammen */
+.acts .word { display: inline-flex; align-items: center; height: var(--h-m); }
 
 /* Bild zur App: ein Bild je App im Stil der App-Store-Grafiken (Geräte mit Rahmen, unten angeschnitten),
    durchsichtig auf einer ruhigen Fläche. Erzeugt mit appstore/_release/webseite-bilder/gen.py. */
-.shot { display: block; overflow: hidden; border-radius: var(--r-l); background: var(--wash-1); }
+.shot { display: block; order: -1; overflow: hidden; margin-bottom: 20px; border-radius: var(--r-l); background: var(--wash-1); }
 .shot img { display: block; width: 100%; height: auto; }
 
 /* ---------- Reiter: iPhone und iPad / Mac ---------- */
 /* Ohne Skript: die Reiter sind Sprungmarken (#ios, #mac). Sichtbar ist die iPhone-Gruppe, außer die Adresse
    zeigt auf die Mac-Gruppe oder eine App darin (#mac, #markover). */
-.reiter .tabs { margin-bottom: 8px; }
 .reiter .tab { display: inline-flex; align-items: center; height: 44px; font-size: var(--fs-16); }
 .reiter .gruppe { scroll-margin-top: 60px; }
-.reiter .gruppe > .app:first-of-type { border-top: 0; }
 .reiter .tab-ios, .reiter:has(.gruppe-mac:target, .gruppe-mac :target) .tab-mac { color: var(--ink); }
 .reiter .tab-ios::after, .reiter:has(.gruppe-mac:target, .gruppe-mac :target) .tab-mac::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 2px; background: var(--ink); }
 .reiter:has(.gruppe-mac:target, .gruppe-mac :target) .tab-ios { color: var(--ink-2); }
 .reiter:has(.gruppe-mac:target, .gruppe-mac :target) .tab-ios::after { content: none; }
 .gruppe-mac { display: none; }
 .reiter:has(.gruppe-mac:target, .gruppe-mac :target) .gruppe-ios { display: none; }
-.reiter:has(.gruppe-mac:target, .gruppe-mac :target) .gruppe-mac { display: block; }
+.reiter:has(.gruppe-mac:target, .gruppe-mac :target) .gruppe-mac { display: grid; }
 
-.more { padding-top: 32px; border-top: 1px solid var(--line); color: var(--ink-2); }
+.more { margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--line); color: var(--ink-2); }
 
 /* ---------- Textseiten: Hilfe, Datenschutz, Impressum ---------- */
 /* Fließtext wird höchstens 65 Zeichen breit. */
@@ -68,18 +72,27 @@
 
 @media (hover: hover) and (pointer: fine) {
   .end a:hover { color: var(--ink); }
+  .acts .word:hover { color: var(--ink); }
   .reiter .tab:hover { color: var(--ink); }
   .text p a:hover, .text li a:hover, .text address a:hover { text-decoration-color: var(--ink); }
 }
 
-/* ---------- schmale Bildschirme ---------- */
+/* ---------- schmale Bildschirme: erst zwei Kacheln nebeneinander, am Telefon eine ---------- */
+@media (max-width: 980px) {
+  .gruppe { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px 24px; }
+}
 @media (max-width: 860px) {
   .web { padding: 0 16px 72px; }
   .top { height: 64px; }
-  .hero { padding: 32px 0 64px; }
-  .app { grid-template-columns: minmax(0, 1fr); gap: 32px; padding: 48px 0; }
-  .app h2, .text .display { font-size: var(--fs-30); letter-spacing: -0.03em; line-height: 1.12; }
+  .hero { padding: 32px 0 48px; }
+  .text .display { font-size: var(--fs-30); letter-spacing: -0.03em; line-height: 1.12; }
   .text { padding-top: 24px; }
+}
+@media (max-width: 620px) {
+  .gruppe { grid-template-columns: minmax(0, 1fr); gap: 48px; padding-top: 24px; }
+  .app p { font-size: var(--fs-17); }
+  .acts .b, .acts .word { height: var(--h-l); }
+  .acts .b { padding: 0 20px; font-size: var(--fs-16); }
 }
 
 @media print {
