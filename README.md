@@ -100,6 +100,16 @@ Bild: `bilder/watched/` (hell: Merkliste und Filme, dunkel: Filme und Serien).
 
 Bild: `bilder/dart/` (nur 501: Eingabe Dart für Dart und Zahlenfeld, hell und dunkel; eigene Aufnahmen mit `appstore/_release/webseite-bilder/aufnehmen-dart.sh`).
 
+## Adressen für App Store Connect (Cleantxt)
+
+| | Deutsch | Englisch |
+|---|---|---|
+| Support-URL | `https://apps.kstaut.de/cleantxt-texteditor/support/` | `https://apps.kstaut.de/cleantxt-text-editor/support/` |
+| Datenschutz-URL | `https://apps.kstaut.de/cleantxt-texteditor/datenschutz/` | `https://apps.kstaut.de/cleantxt-text-editor/privacy/` |
+| Marketing-URL (freiwillig) | `https://apps.kstaut.de/#cleantxt` | `https://apps.kstaut.de/en/#cleantxt` |
+
+Bild: `bilder/cleantxt/` (hell: Editor und Markdown-Vorschau, dunkel: Markdown-Vorschau und JSON-Baum; nur Motive ohne den alten Namen „Reintext“). Sobald es neue Rohbilder der Store-Grafiken gibt, mit `gen.py cleantxt` neu erzeugen. Die Store-Zeile ist auskommentiert und enthält `idXXXXXXXXXX` als Platzhalter für die App-ID.
+
 ## Adressen für App Store Connect (Markover)
 
 | | Deutsch | Englisch |
