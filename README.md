@@ -110,7 +110,7 @@ Bild: `bilder/dart/` (nur 501: Eingabe Dart für Dart und Zahlenfeld, hell und d
 | Datenschutz-URL | `https://apps.kstaut.de/cleantxt-texteditor/datenschutz/` | `https://apps.kstaut.de/cleantxt-text-editor/privacy/` |
 | Marketing-URL (freiwillig) | `https://apps.kstaut.de/#cleantxt` | `https://apps.kstaut.de/en/#cleantxt` |
 
-Bild: `bilder/cleantxt/` (hell: Editor und Markdown-Vorschau, dunkel: Markdown-Vorschau und JSON-Baum; nur Motive ohne den alten Namen „Reintext“). Sobald es neue Rohbilder der Store-Grafiken gibt, mit `gen.py cleantxt` neu erzeugen. Die Store-Zeile ist auskommentiert und enthält `idXXXXXXXXXX` als Platzhalter für die App-ID.
+Bild: `bilder/cleantxt/` (hell: Editor und Markdown-Vorschau, dunkel: Markdown-Vorschau und JSON-Baum; nur Motive ohne den alten Namen „Reintext“). Sobald es neue Rohbilder der Store-Grafiken gibt, mit `gen.py cleantxt` neu erzeugen. Seit 14.12.2026 im App Store (App-ID 6845968471), der Eintrag verlinkt dorthin.
 
 ## Adressen für App Store Connect (Plain)
 
@@ -130,7 +130,7 @@ Bild: `bilder/plain/` (hell: Seite mit Cookie-Fenster und aufgeräumt, dunkel: a
 | Datenschutz-URL | `https://apps.kstaut.de/markover-bildschirmfotos/datenschutz/` | `https://apps.kstaut.de/markover-screenshots/privacy/` |
 | Marketing-URL (freiwillig) | `https://apps.kstaut.de/#markover` | `https://apps.kstaut.de/en/#markover` |
 
-Markover ist eine Mac-App (Mac App Store, 8,99 €). Bild: `bilder/markover/` (Editor-Fenster mit einer kurzen Anleitung: Zwei-Faktor-Anmeldung einschalten). Die Store-Zeile ist auskommentiert und enthält `idXXXXXXXXXX` als Platzhalter für die App-ID.
+Markover ist eine Mac-App (Mac App Store, 9,99 €). Bild: `bilder/markover/` (Editor-Fenster mit einer kurzen Anleitung: Zwei-Faktor-Anmeldung einschalten). Die Store-Zeile ist auskommentiert und enthält `idXXXXXXXXXX` als Platzhalter für die App-ID.
 
 ## Wenn die App im App Store ist
 
