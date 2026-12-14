@@ -23,6 +23,8 @@ Gestaltet nach meinem Designschema „Kreide“ (`design-system`, dort `DESIGN.m
 | `watched-movies-shows/support/`, `watched-movies-shows/privacy/` | dasselbe auf Englisch |
 | `dart-spielstand/support/`, `dart-spielstand/datenschutz/` | Hilfe und Datenschutzerklärung von „Dart“ (im Store „Dart – Spielstand“, EN „Dart – Scoreboard“) |
 | `dart-scoreboard/support/`, `dart-scoreboard/privacy/` | dasselbe auf Englisch |
+| `plain-fuer-safari/support/`, `plain-fuer-safari/datenschutz/` | Hilfe und Datenschutzerklärung von „Plain“ (Safari-Erweiterung; im Store „Plain für Safari“, EN „Plain Web for Safari“) |
+| `plain-web-for-safari/support/`, `plain-web-for-safari/privacy/` | dasselbe auf Englisch |
 | `markover-bildschirmfotos/support/`, `markover-bildschirmfotos/datenschutz/` | Hilfe und Datenschutzerklärung von „Markover“ (Mac-App; im Store „Markover – Screenshot-Editor“, EN „Markover – Screenshot Editor“) |
 | `markover-screenshots/support/`, `markover-screenshots/privacy/` | dasselbe auf Englisch |
 | `bilder/<app>/` | Ein Bild je App im Stil der Store-Grafiken: `de-hell`, `de-dunkel`, `en-hell`, `en-dunkel` (WebP, 1200 × 1000, durchsichtig) |
@@ -109,6 +111,16 @@ Bild: `bilder/dart/` (nur 501: Eingabe Dart für Dart und Zahlenfeld, hell und d
 | Marketing-URL (freiwillig) | `https://apps.kstaut.de/#cleantxt` | `https://apps.kstaut.de/en/#cleantxt` |
 
 Bild: `bilder/cleantxt/` (hell: Editor und Markdown-Vorschau, dunkel: Markdown-Vorschau und JSON-Baum; nur Motive ohne den alten Namen „Reintext“). Sobald es neue Rohbilder der Store-Grafiken gibt, mit `gen.py cleantxt` neu erzeugen. Die Store-Zeile ist auskommentiert und enthält `idXXXXXXXXXX` als Platzhalter für die App-ID.
+
+## Adressen für App Store Connect (Plain)
+
+| | Deutsch | Englisch |
+|---|---|---|
+| Support-URL | `https://apps.kstaut.de/plain-fuer-safari/support/` | `https://apps.kstaut.de/plain-web-for-safari/support/` |
+| Datenschutz-URL | `https://apps.kstaut.de/plain-fuer-safari/datenschutz/` | `https://apps.kstaut.de/plain-web-for-safari/privacy/` |
+| Marketing-URL (freiwillig) | `https://apps.kstaut.de/#plain` | `https://apps.kstaut.de/en/#plain` |
+
+Bild: `bilder/plain/` (hell: Seite mit Cookie-Fenster und aufgeräumt, dunkel: aufgeräumt und dunkel gefärbt; mit `gen.py plain`). Die Store-Zeile ist auskommentiert und enthält schon die App-ID.
 
 ## Adressen für App Store Connect (Markover)
 
