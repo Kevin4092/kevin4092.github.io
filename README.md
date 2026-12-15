@@ -120,7 +120,7 @@ Bild: `bilder/cleantxt/` (hell: Editor und Markdown-Vorschau, dunkel: Markdown-V
 | Datenschutz-URL | `https://apps.kstaut.de/plain-fuer-safari/datenschutz/` | `https://apps.kstaut.de/plain-web-for-safari/privacy/` |
 | Marketing-URL (freiwillig) | `https://apps.kstaut.de/#plain` | `https://apps.kstaut.de/en/#plain` |
 
-Bild: `bilder/plain/` (hell: Seite mit Cookie-Fenster und aufgeräumt, dunkel: aufgeräumt und dunkel gefärbt; mit `gen.py plain`). Die Store-Zeile ist auskommentiert und enthält schon die App-ID.
+Bild: `bilder/plain/` (hell und dunkel dasselbe Motiv: Seite mit Cookie-Fenster und aufgeräumt; mit `gen.py plain`). Die Store-Zeile ist auskommentiert und enthält schon die App-ID.
 
 ## Adressen für App Store Connect (Markover)
 
