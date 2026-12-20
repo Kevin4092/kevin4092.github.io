@@ -13,7 +13,7 @@ Gestaltet nach meinem Designschema „Kreide“ (`design-system`, dort `DESIGN.m
 | `index.html`, `en/index.html` | Apps-Seite (Deutsch, Englisch). Eine App = ein `<article class="app">`, in der Gruppe ihres Geräts (`#ios` oder `#mac`). Die Reiter darüber sind Sprungmarken, ohne Skript; die Zahl im Reiter von Hand anpassen. |
 | `impressum.html` | Impressum für die Website und alle Apps |
 | `datenschutz.html`, `en/privacy.html` | Datenschutzerklärung der Website; verweist auf die Erklärung jeder App |
-| `kalender-als-pdf/support/`, `kalender-als-pdf/datenschutz/` | Hilfe und Datenschutzerklärung von „Kalender als PDF“. |
+| `kalender-als-pdf/support/`, `kalender-als-pdf/datenschutz/` | Hilfe und Datenschutzerklärung von „Kalender drucken als PDF“. |
 | `calendar-to-pdf/support/`, `calendar-to-pdf/privacy/` | dasselbe auf Englisch |
 | `brief-als-pdf/support/`, `brief-als-pdf/datenschutz/` | Hilfe und Datenschutzerklärung von „Brief als PDF“ (EN: Letter to PDF) |
 | `letter-to-pdf/support/`, `letter-to-pdf/privacy/` | dasselbe auf Englisch |
@@ -54,7 +54,7 @@ git merge entwurf
 git push
 ```
 
-## Adressen für App Store Connect (Kalender als PDF)
+## Adressen für App Store Connect (Kalender drucken als PDF)
 
 | | Deutsch | Englisch |
 |---|---|---|
