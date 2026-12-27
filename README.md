@@ -10,7 +10,7 @@ Gestaltet nach meinem Designschema „Kreide“ (`design-system`, dort `DESIGN.m
 
 | Datei | Zweck |
 |---|---|
-| `index.html`, `en/index.html` | Apps-Seite (Deutsch, Englisch). Eine App = ein `<article class="app">`, in der Gruppe ihres Geräts (`#ios` oder `#mac`). Dazu gibt es die Gruppen Open Source (`#open-source`) und Spiele (`#spiele`, EN `#games`); Browser Harness verlinkt auf das GitHub-Repo; das Mähspiel steht dort als Platzhalter ohne Bild und ohne Link, bis es veröffentlicht ist. Die Reiter darüber sind Sprungmarken, ohne Skript; die Zahl im Reiter von Hand anpassen. |
+| `index.html`, `en/index.html` | Apps-Seite (Deutsch, Englisch). Eine App = ein `<article class="app">`, in der Gruppe ihres Geräts (`#ios` oder `#mac`). Dazu gibt es die Gruppen Open Source (`#open-source`) und Spiele (`#spiele`, EN `#games`); Browser Harness verlinkt auf das GitHub-Repo; Rocket Sprint und Kopfrechnen stehen unter Spiele, das Mähspiel steht dort als Platzhalter ohne Bild und ohne Link, bis es veröffentlicht ist. Die Reiter darüber sind Sprungmarken, ohne Skript; die Zahl im Reiter von Hand anpassen. |
 | `impressum.html` | Impressum für die Website und alle Apps |
 | `datenschutz.html`, `en/privacy.html` | Datenschutzerklärung der Website; verweist auf die Erklärung jeder App |
 | `kalender-als-pdf/support/`, `kalender-als-pdf/datenschutz/` | Hilfe und Datenschutzerklärung von „Kalender drucken als PDF“. |
@@ -25,6 +25,10 @@ Gestaltet nach meinem Designschema „Kreide“ (`design-system`, dort `DESIGN.m
 | `dart-scoreboard/support/`, `dart-scoreboard/privacy/` | dasselbe auf Englisch |
 | `plain-fuer-safari/support/`, `plain-fuer-safari/datenschutz/` | Hilfe und Datenschutzerklärung von „Plain“ (Safari-Erweiterung; im Store „Plain für Safari“, EN „Plain Web for Safari“) |
 | `plain-web-for-safari/support/`, `plain-web-for-safari/privacy/` | dasselbe auf Englisch |
+| `rocket-sprint/support/`, `rocket-sprint/datenschutz/` | Hilfe und Datenschutzerklärung von „Rocket Sprint“ (im Store „Rocket Sprint – Weltraumspiel“, EN „Rocket Sprint – Space Dodge“) |
+| `rocket-sprint-space-dodge/support/`, `rocket-sprint-space-dodge/privacy/` | dasselbe auf Englisch |
+| `kopfrechnen-60-sekunden/support/`, `kopfrechnen-60-sekunden/datenschutz/` | Hilfe und Datenschutzerklärung von „Kopfrechnen“ (im Store „Kopfrechnen – 60 Sekunden“, EN „Mental Math – 60 Seconds“) |
+| `mental-math-60-seconds/support/`, `mental-math-60-seconds/privacy/` | dasselbe auf Englisch |
 | `markover-bildschirmfotos/support/`, `markover-bildschirmfotos/datenschutz/` | Hilfe und Datenschutzerklärung von „Markover“ (Mac-App; im Store „Markover – Screenshot-Editor“, EN „Markover – Screenshot Editor“) |
 | `markover-screenshots/support/`, `markover-screenshots/privacy/` | dasselbe auf Englisch |
 | `bilder/<app>/` | Ein Bild je App im Stil der Store-Grafiken: `de-hell`, `de-dunkel`, `en-hell`, `en-dunkel` (WebP, 1200 × 1000, durchsichtig) |
@@ -131,6 +135,26 @@ Bild: `bilder/plain/` (hell und dunkel dasselbe Motiv: Seite mit Cookie-Fenster 
 | Marketing-URL (freiwillig) | `https://apps.kstaut.de/#markover` | `https://apps.kstaut.de/en/#markover` |
 
 Markover ist eine Mac-App (Mac App Store, 9,99 €). Bild: `bilder/markover/` (Editor-Fenster mit einer kurzen Anleitung: Zwei-Faktor-Anmeldung einschalten). Die Store-Zeile ist auskommentiert und enthält `idXXXXXXXXXX` als Platzhalter für die App-ID.
+
+## Adressen für App Store Connect (Rocket Sprint)
+
+| | Deutsch | Englisch |
+|---|---|---|
+| Support-URL | `https://apps.kstaut.de/rocket-sprint/support/` | `https://apps.kstaut.de/rocket-sprint-space-dodge/support/` |
+| Datenschutz-URL | `https://apps.kstaut.de/rocket-sprint/datenschutz/` | `https://apps.kstaut.de/rocket-sprint-space-dodge/privacy/` |
+| Marketing-URL (freiwillig) | `https://apps.kstaut.de/#rocket-sprint` | `https://apps.kstaut.de/en/#rocket-sprint` |
+
+Steht im Reiter Spiele. Bild: `bilder/rocket-sprint/` (Rohbilder aus `appstore/_release/spiele-grafik/`). Die Store-Zeile ist auskommentiert und enthält schon die App-ID.
+
+## Adressen für App Store Connect (Kopfrechnen)
+
+| | Deutsch | Englisch |
+|---|---|---|
+| Support-URL | `https://apps.kstaut.de/kopfrechnen-60-sekunden/support/` | `https://apps.kstaut.de/mental-math-60-seconds/support/` |
+| Datenschutz-URL | `https://apps.kstaut.de/kopfrechnen-60-sekunden/datenschutz/` | `https://apps.kstaut.de/mental-math-60-seconds/privacy/` |
+| Marketing-URL (freiwillig) | `https://apps.kstaut.de/#kopfrechnen` | `https://apps.kstaut.de/en/#kopfrechnen` |
+
+Steht im Reiter Spiele. Bild: `bilder/kopfrechnen/` (Rohbilder aus `appstore/_release/spiele-grafik/`). Die Store-Zeile ist auskommentiert und enthält schon die App-ID.
 
 ## Wenn die App im App Store ist
 
