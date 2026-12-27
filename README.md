@@ -10,7 +10,7 @@ Gestaltet nach meinem Designschema „Kreide“ (`design-system`, dort `DESIGN.m
 
 | Datei | Zweck |
 |---|---|
-| `index.html`, `en/index.html` | Apps-Seite (Deutsch, Englisch). Eine App = ein `<article class="app">`, in der Gruppe ihres Geräts (`#ios` oder `#mac`). Dazu gibt es die Gruppen Open Source (`#open-source`) und Spiele (`#spiele`, EN `#games`); Browser Harness verlinkt auf das GitHub-Repo; Rocket Sprint und Kopfrechnen stehen unter Spiele, das Mähspiel steht dort als Platzhalter ohne Bild und ohne Link, bis es veröffentlicht ist. Die Reiter darüber sind Sprungmarken, ohne Skript; die Zahl im Reiter von Hand anpassen. |
+| `index.html`, `en/index.html` | Apps-Seite (Deutsch, Englisch). Eine App = ein `<article class="app">`, in der Gruppe ihres Geräts (`#ios` oder `#mac`). Dazu gibt es die Gruppen Open Source (`#open-source`) und Spiele (`#spiele`, EN `#games`); Browser Harness verlinkt auf das GitHub-Repo; unter Spiele kommt nur, was man am Computer spielt, iPhone-Spiele stehen bei iPhone und iPad; das Mähspiel steht dort als Platzhalter ohne Bild und ohne Link, bis es veröffentlicht ist. Die Reiter darüber sind Sprungmarken, ohne Skript; die Zahl im Reiter von Hand anpassen. Reihenfolge je Bereich: erst die veröffentlichten Apps, dann die angekündigten, jeweils alphabetisch. |
 | `impressum.html` | Impressum für die Website und alle Apps |
 | `datenschutz.html`, `en/privacy.html` | Datenschutzerklärung der Website; verweist auf die Erklärung jeder App |
 | `kalender-als-pdf/support/`, `kalender-als-pdf/datenschutz/` | Hilfe und Datenschutzerklärung von „Kalender drucken als PDF“. |
@@ -144,7 +144,7 @@ Markover ist eine Mac-App (Mac App Store, 9,99 €). Bild: `bilder/markover/` (E
 | Datenschutz-URL | `https://apps.kstaut.de/rocket-sprint/datenschutz/` | `https://apps.kstaut.de/rocket-sprint-space-dodge/privacy/` |
 | Marketing-URL (freiwillig) | `https://apps.kstaut.de/#rocket-sprint` | `https://apps.kstaut.de/en/#rocket-sprint` |
 
-Steht im Reiter Spiele. Bild: `bilder/rocket-sprint/` (Rohbilder aus `appstore/_release/spiele-grafik/`). Die Store-Zeile ist auskommentiert und enthält schon die App-ID.
+Steht im Reiter iPhone und iPad. Bild: `bilder/rocket-sprint/` (Rohbilder aus `appstore/_release/spiele-grafik/`). Die Store-Zeile ist auskommentiert und enthält schon die App-ID.
 
 ## Adressen für App Store Connect (Kopfrechnen)
 
@@ -154,7 +154,7 @@ Steht im Reiter Spiele. Bild: `bilder/rocket-sprint/` (Rohbilder aus `appstore/_
 | Datenschutz-URL | `https://apps.kstaut.de/kopfrechnen-60-sekunden/datenschutz/` | `https://apps.kstaut.de/mental-math-60-seconds/privacy/` |
 | Marketing-URL (freiwillig) | `https://apps.kstaut.de/#kopfrechnen` | `https://apps.kstaut.de/en/#kopfrechnen` |
 
-Steht im Reiter Spiele. Bild: `bilder/kopfrechnen/` (Rohbilder aus `appstore/_release/spiele-grafik/`). Die Store-Zeile ist auskommentiert und enthält schon die App-ID.
+Steht im Reiter iPhone und iPad. Bild: `bilder/kopfrechnen/` (Rohbilder aus `appstore/_release/spiele-grafik/`). Die Store-Zeile ist auskommentiert und enthält schon die App-ID.
 
 ## Wenn die App im App Store ist
 
